@@ -93,6 +93,15 @@
       color: #2b2623;
     }
 
+    .resource-group ul {
+      padding-left: 1.35rem;
+      margin: 0.75rem 0;
+    }
+
+    .resource-group li {
+      margin: 0.65rem 0;
+    }
+
     .house-standard {
       margin-top: 0.75rem;
       padding: 0.75rem 1rem;
@@ -104,6 +113,20 @@
 
     .house-standard strong {
       color: #2b2623;
+    }
+
+    blockquote.house-standard {
+      margin: 1rem 0 0;
+    }
+
+    blockquote.house-standard p {
+      margin-top: 0;
+    }
+
+    blockquote.house-standard footer {
+      margin-top: 0.5rem;
+      font-size: 0.88rem;
+      color: #5a514b;
     }
 
     .resource-section:nth-of-type(even) {
@@ -188,12 +211,14 @@
       "name": "Wine & Travel Resources, Gear & Regional Guides",
       "description": "A curated reference for wine, terroir, grape varietals, distributors, luggage, travel transit, and regional destinations at Thistle & Cypress.",
       "url": "https://thistleandcypress.com/wine-travel/resources/",
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-11-30",
       "about": [
         { "@type": "Thing", "name": "Wine and Terroir" },
+        { "@type": "Thing", "name": "Wineries and Wine Retailers" },
         { "@type": "Thing", "name": "Luggage and Travel Gear" },
-        { "@type": "Thing", "name": "Airlines and Cruise Lines" },
-        { "@type": "Thing", "name": "Regional Travel and Tourism" }
+        { "@type": "Thing", "name": "Airlines" },
+        { "@type": "Thing", "name": "Cruise Lines" },
+        { "@type": "Thing", "name": "Regional Travel, Tourism and Airports" }
       ]
     }
   ]
@@ -207,8 +232,8 @@
   <!-- HERO -->
   <header class="hero" role="banner" style="background-image: url('/wine-travel/images/wine-travel-hero.jpg');">
     <div class="hero-inner">
-      <p class="eyebrow">Explore · Taste · Discover</p>
-      <h1>Wine & Travel Resources</h1>
+      <p class="eyebrow">Explore &middot; Taste &middot; Discover</p>
+      <h1>Wine &amp; Travel Resources</h1>
       <p class="tagline">
         Information to help enrich your world, one sip and one journey at a time.
       </p>
@@ -226,10 +251,10 @@
     <a href="/wine-travel/" class="active" aria-current="page">Wine &amp; Travel</a>
   </nav>
 
-   <!-- WINE & TRAVEL SUB-NAVIGATION -->
-    <nav class="subnav" role="navigation" aria-label="Wine and travel sections">
-    <a href="/wine-travel/">Wine & Travel</a>
-    <a href="/wine-travel/wine/">Wine & Terroir</a>
+  <!-- WINE & TRAVEL SUB-NAVIGATION -->
+  <nav class="subnav" role="navigation" aria-label="Wine and travel sections">
+    <a href="/wine-travel/">Wine &amp; Travel</a>
+    <a href="/wine-travel/wine/">Wine &amp; Terroir</a>
     <a href="/wine-travel/america/">American Destinations</a>
     <a href="/wine-travel/international/">World Journeys</a>
     <a href="index.html" class="active" aria-current="page">Resources</a>
@@ -247,7 +272,7 @@
     <div class="tools-principles">
       <p>
         This page brings together educational guides, commercial gear we use or evaluate,
-        and regional destinations we value—kept organized so stories stay focused on the
+        and regional destinations we value&mdash;kept organized so stories stay focused on the
         experience while reference links live in one clear place.
       </p>
 
@@ -291,118 +316,263 @@
       <div class="resource-group">
         <h3>Grape Varietals &amp; Tasting Notes</h3>
         <p>
-          Reference guides for comparing structural traits—acidity, tannin, body, and aromatic
-          profiles—across classic and emerging grapes.
+          Reference guides for comparing structural traits&mdash;acidity, tannin, body, and aromatic
+          profiles&mdash;across classic varieties and local vineyards.
         </p>
-        <p class="house-standard">
-          <strong>Reference slot:</strong> Add grape profile encyclopedias, appellation maps, and tasting glossaries here as you build out your wine notes.
-        </p>
+        <ul>
+          <li>
+            <a href="https://www.wineenthusiast.com/culture/wine-for-beginners/" target="_blank" rel="noopener noreferrer">Wine Enthusiast: Wine for Beginners</a> &mdash; Core overview of varieties, tasting fundamentals, and serving basics.
+          </li>
+          <li>
+            <a href="https://www.totalwine.com/discover/learn/wine-guide" target="_blank" rel="noopener noreferrer">Total Wine &amp; More: Guide to Wine</a> &mdash; Quick-reference articles organized by red, white, ros&eacute;, sparkling, and dessert styles.
+          </li>
+          <li>
+            <a href="https://pennsylvaniawine.com/wine-education/blog/pennsylvania-grapes-guide" target="_blank" rel="noopener noreferrer">Pennsylvania Wine: Pennsylvania Grapes Guide</a> &mdash; Notes on hybrids, native grapes, and classic varieties grown across Pennsylvania&rsquo;s wine regions.
+          </li>
+        </ul>
       </div>
 
       <div class="resource-group">
         <h3>Terroir, Soil &amp; Climate</h3>
         <p>
-          Resources that trace how elevation, diurnal swings, vineyard aspect, and geology influence
-          ripening and balance in the bottle.
+          Resources that trace how elevation, climate, geology, and regional heritage influence
+          structure and character in the bottle.
+        </p>
+        <ul>
+          <li>
+            <a href="https://primalwine.com/blogs/wine-101/terroir-guide" target="_blank" rel="noopener noreferrer">Primal Wine: Terroir Guide</a> &mdash; Foundational breakdown of how place, climate, soil, and winemaking practices shape wine.
+          </li>
+          <li>
+            <a href="https://napavintners.com/trade/napa-valley-rocks/" target="_blank" rel="noopener noreferrer">Napa Valley Vintners: Napa Valley Rocks</a> &mdash; Educational look at Napa Valley&rsquo;s geology, nested AVAs, and microclimates.
+          </li>
+          <li>
+            <a href="https://winecountrydiscoveries.com/regions/italy" target="_blank" rel="noopener noreferrer">Wine Country Discoveries: Wine Regions of Italy</a> &mdash; Overview of major Italian wine regions&mdash;from Tuscany and Piemonte to Veneto, Sicily, and Umbria&mdash;and their signature grapes.
+          </li>
+        </ul>
+        <p class="house-standard">
+          <strong>Close to home &amp; heritage:</strong> Pairing local Pennsylvania grape notes with Italian regional references reflects both our surroundings and the roots behind Thistle &amp; Cypress.
         </p>
       </div>
     </section>
 
     <section class="resource-section" id="producers-distributors">
       <h2>II. Wine Brands &amp; Distributors</h2>
-      <p>Wineries, importers, merchants, and distributors worth tracking when sourcing bottles or learning about production.</p>
+      <p>Wineries, regional ordering channels, and producers we reference for everyday pours, celebrations, and tasting notes.</p>
 
       <div class="resource-group">
-        <h3>Producers &amp; Importers</h3>
+        <h3>Producers &amp; Wineries</h3>
         <p>
-          Estates and specialty importers whose bottles or regional philosophies we reference in our wine writing.
+          Wineries we enjoy, follow, or have visited&mdash;spanning everyday Napa Valley Cabernets,
+          celebratory bottles, and wines we have pared back from after relocating.
+        </p>
+        <ul>
+          <li>
+            <a href="https://www.bvwines.com/" target="_blank" rel="noopener noreferrer">Beaulieu Vineyard (BV)</a> &mdash; Our go-to everyday Napa Valley Cabernet Sauvignon.
+          </li>
+          <li>
+            <a href="https://hallwines.com/" target="_blank" rel="noopener noreferrer">HALL Wines</a> &mdash; Thoughtful Napa Valley Cabernets worth considering (keeping an eye on price points).
+          </li>
+          <li>
+            <strong>Merryvale</strong> &mdash; Pricey, bold red profile; we haven&rsquo;t had it in 7&ndash;8 years so we can&rsquo;t speak to current varietals, though past profile flights stood out.
+          </li>
+          <li>
+            <a href="https://www.amicicellars.com/" target="_blank" rel="noopener noreferrer">Amici Cellars</a> &mdash; Very strong reds and our go-to celebratory wine; the one wine club membership we kept after leaving San Francisco and still look forward to receiving.
+          </li>
+          <li>
+            <a href="https://sequoiagrove.com/" target="_blank" rel="noopener noreferrer">Sequoia Grove</a> &mdash; Covered in our wine writing; we pared back from our former club membership after moving, though the wines remain consistently good&mdash;not &ldquo;cheap,&rdquo; yet a solid option for a dinner party, special occasion, or oenophile gift, with particular affection for Cabernet Franc and Cambium.
+          </li>
+        </ul>
+        <p class="house-standard">
+          <strong>How our cellar shifted:</strong> Leaving San Francisco led us to streamline club commitments&mdash;keeping <strong>Amici Cellars</strong> for celebrations while drawing on past favorites and regional options.
         </p>
       </div>
 
       <div class="resource-group">
         <h3>Retailers &amp; Distributors</h3>
         <p>
-          Regional distributors, bottle shops, and wine merchants we use or follow for availability and selection.
+          Channels and specialty merchants for sourcing domestic and Italian bottles.
         </p>
-        <p class="house-standard">
-          <strong>In our cellar &amp; notes:</strong> Add preferred regional distributors, merchants, or tasting rooms here—keeping commercial/affiliate links grouped cleanly under the top disclosure.
-        </p>
+        <ul>
+          <li>
+            <a href="https://www.pa.gov/agencies/lcb/shop-wine-spirits" target="_blank" rel="noopener noreferrer">Pennsylvania Liquor Control Board (PLCB): Shop Wine &amp; Spirits</a> &mdash; Official state portal for ordering wine and spirits inside Pennsylvania, locating stores, and reviewing direct-shipping rules.
+          </li>
+          <li>
+            <a href="https://www.eatalyvino.com/" target="_blank" rel="noopener noreferrer">Eataly Vino</a> &mdash; Dedicated online shop for sommelier-selected regional Italian wines and spirits, with shipping to eligible states.
+          </li>
+        </ul>
       </div>
     </section>
 
     <section class="resource-section" id="luggage-gear">
       <h2>III. Luggage &amp; Travel Gear</h2>
-      <p>Bags, cases, and carry pieces evaluated for durability, organization, and warranty support.</p>
+      <p>Bags, cases, and carry pieces evaluated for durability, organization, and long-term repair support.</p>
 
       <div class="resource-group">
         <h3>Briggs &amp; Riley</h3>
         <p>
-          Structured rolling bags and travel cases designed around practical packing compartments and long-term repairability.
+          Structured rolling bags, weekenders, and packing systems designed around practical
+          compartments, compression, and long-term repairability.
         </p>
+        <ul>
+          <li>
+            <a href="https://www.briggs-riley.com/collections/shop-all" target="_blank" rel="noopener noreferrer">Briggs &amp; Riley: Full Collection</a> &mdash; Our go-to luggage line for build quality and repair service. We each travel with their black Essential 22&quot; Carry-On&mdash;true workhorses&mdash;alongside Rick&rsquo;s Cabin Bag, two Weekender Duffel bags, and several packing cubes and compression pieces.
+          </li>
+        </ul>
         <p class="house-standard">
-          <strong>Our current favorite:</strong> <strong>Briggs &amp; Riley</strong> is our go-to luggage brand right now for its build quality, thoughtful layout, and reliability on trips.
+          <strong>Our current favorite:</strong> <strong>Briggs &amp; Riley</strong> anchors our core travel kit thanks to its thoughtful interior layout, compression capacity, and reliable repair backing across real miles.
         </p>
       </div>
 
       <div class="resource-group">
         <h3>Tumi</h3>
         <p>
-          Business and travel bags, briefcases, and cases known for ballistic nylon or structured shells and modular pockets.
+          Business and travel bags, backpacks, and cases known for durable ballistic fabrics and
+          modular pocket organization.
         </p>
+        <ul>
+          <li>
+            <a href="https://www.tumi.com/" target="_blank" rel="noopener noreferrer">Tumi</a> &mdash; We have traveled extensively with their men&rsquo;s backpacks, travel accessories, packing cubes, carry-ons, and checked bags, favoring their ballistic fabric pieces for how well they resist scuffs and scratching in cargo holds.
+          </li>
+        </ul>
       </div>
 
       <div class="resource-group">
-        <h3>Packing &amp; Transit Accessories</h3>
+        <h3>Additional Brands &amp; Packing Accessories</h3>
         <p>
-          Organizers, garment sleeves, tags, and small everyday carry items that keep movement smooth.
+          A growing shelf for other luggage makers, organizers, garment sleeves, and transit
+          accessories we test on the road&mdash;with room to expand as we discover new favorites or partner
+          with makers aligned with how we travel.
         </p>
       </div>
     </section>
 
     <section class="resource-section" id="airlines-cruises">
       <h2>IV. Airlines &amp; Cruise Lines</h2>
-      <p>Carriers, routes, and cruise operators referenced when planning itineraries or comparing travel logistics.</p>
+      <p>Carriers, loyalty networks, and cruise operators we rely on when planning itineraries and comparing travel logistics.</p>
 
       <div class="resource-group">
         <h3>Airlines</h3>
         <p>
-          Airlines and route networks relevant to direct connections, seasonal schedules, and trip planning.
+          Carriers whose route networks, cabin consistency, and loyalty programs fit how we
+          actually travel&mdash;from West Coast hops and transcontinental routes to Hawaii, Asia, and Europe.
+        </p>
+        <ul>
+          <li>
+            <a href="https://www.united.com/" target="_blank" rel="noopener noreferrer">United Airlines</a> &mdash; After 15 years in California, United&rsquo;s aircraft and service became second nature; after holding Premier 1K status in prior years, we continue flying with Premier Platinum and Gold status.
+          </li>
+          <li>
+            <a href="https://www.delta.com/" target="_blank" rel="noopener noreferrer">Delta Air Lines</a> &mdash; Our primary carrier during our Ohio years (including inaugural Diamond Medallion status) and still a reliable option for Palm Springs&ndash;Salt Lake City holiday trips or well-timed routes out of Pittsburgh.
+          </li>
+          <li>
+            <a href="https://www.alaskaair.com/" target="_blank" rel="noopener noreferrer">Alaska Airlines &amp; Hawaiian Airlines</a> &mdash; Strong partners for West Coast travel and California&ndash;Hawaii&ndash;Asia routes; now operating together under the AS carrier code and the combined Atmos Rewards program, including expanding 787 service from Seattle to Europe.
+          </li>
+        </ul>
+        <p class="house-standard">
+          <strong>How we choose carriers:</strong> We prioritize route reliability, cabin comfort, and meaningful loyalty reciprocity&mdash;sticking with networks we know well rather than listing every carrier in the sky.
         </p>
       </div>
 
       <div class="resource-group">
         <h3>Cruise Lines &amp; Voyages</h3>
         <p>
-          Ocean, river, or expedition lines—alongside port and embarkation notes—for slower, multi-stop travel.
+          Ocean, river, and expedition lines we sail, follow, or keep on our radar&mdash;centered on
+          Celebrity Cruises while leaving room for other lines when the itinerary or timing is right.
+        </p>
+        <ul>
+          <li>
+            <a href="https://www.celebritycruises.com/" target="_blank" rel="noopener noreferrer">Celebrity Cruises</a> &mdash; Our go-to cruise line and Captain&rsquo;s Club home as we work toward Zenith; while Celebrity has also moved into river cruising, its river footprint and pricing are still maturing compared with established river specialists.
+          </li>
+          <li>
+            <a href="https://www.royalcaribbean.com/" target="_blank" rel="noopener noreferrer">Royal Caribbean</a> &mdash; Sister brand within Royal Caribbean Group with the Crown &amp; Anchor Society loyalty program.
+          </li>
+          <li>
+            <a href="https://www.silversea.com/" target="_blank" rel="noopener noreferrer">Silversea</a> &mdash; Luxury small-ship and expedition sister brand within Royal Caribbean Group (Venetian Society).
+          </li>
+          <li>
+            <a href="https://www.vikingrivercruises.com/" target="_blank" rel="noopener noreferrer">Viking River Cruises</a> &mdash; A major benchmark in river cruising, with broad European and global river itineraries and established pricing structures.
+          </li>
+          <li>
+            <a href="https://www.seabourn.com/" target="_blank" rel="noopener noreferrer">Seabourn</a> &mdash; Intimate, high-touch ocean and expedition cruising we wouldn&rsquo;t rule out when a particular route or destination calls for a special voyage.
+          </li>
+        </ul>
+        <blockquote class="house-standard">
+          <p>
+            &ldquo;Members can now receive one-for-one tier matching across all three Royal Caribbean Group brands: Royal Caribbean International&reg;, Celebrity Cruises&reg; and Silversea&reg;... points are earned at the individual brand level and cannot be combined. With the introduction of the Points Choice program, guests may transfer points earned within Royal Caribbean Group loyalty programs to another sister brand loyalty program...&rdquo;
+          </p>
+          <footer>
+            &mdash; <a href="https://www.royalcaribbeangroup.com/loyalty-status-match-faqs/" target="_blank" rel="noopener noreferrer">Royal Caribbean Group: Loyalty Status Match FAQs</a>
+          </footer>
+        </blockquote>
+        <p class="house-standard">
+          <strong>Keeping the door open:</strong> Loyalty anchors us with Celebrity and Royal Caribbean Group, yet we leave room to explore other ocean, river, or expedition lines whenever a route or experience fits.
         </p>
       </div>
     </section>
 
     <section class="resource-section" id="destinations-boards">
       <h2>V. Cities, Airports, Travel Organizations &amp; Tourism Boards</h2>
-      <p>Civic guides, regional tourism boards, travel organizations, airports, and city references for planning visits.</p>
+      <p>Official civic guides, regional tourism boards, and destination portals for local information, places to stay, and things to do&mdash;a starting set we will expand as we document more travels.</p>
 
       <div class="resource-group">
-        <h3>Regional &amp; Local Tourism Boards</h3>
+        <h3>Regional &amp; National Tourism Boards</h3>
         <p>
-          Official destination boards that provide up-to-date local calendars, trails, heritage sites, and community guides.
+          Official tourism boards covering the landscapes close to home and the Scottish and
+          Italian regions woven into our story.
         </p>
+        <ul>
+          <li>
+            <a href="https://www.visitmercercountypa.com/" target="_blank" rel="noopener noreferrer">Visit Mercer County PA</a> &mdash; Local visitor guide for nearby towns, countryside drives, lodging, and things to do close to home in northwestern Pennsylvania.
+          </li>
+          <li>
+            <a href="https://www.visitscotland.com/" target="_blank" rel="noopener noreferrer">VisitScotland</a> &mdash; Official national tourism portal for planning routes, stays, and heritage exploration across Scotland.
+          </li>
+          <li>
+            <a href="https://www.visittuscany.com/en/index.html" target="_blank" rel="noopener noreferrer">Visit Tuscany</a> &mdash; Official regional travel guide for Tuscan hill towns, countryside stays, food, wine, and itineraries.
+          </li>
+        </ul>
         <p class="house-standard">
-          <strong>Close to home:</strong> <strong>Visit Mercer County PA</strong> is a great example of a local tourism resource for exploring nearby towns, countryside drives, and regional spots.
+          <strong>Rooted in place &amp; heritage:</strong> Pairing northwestern Pennsylvania with Scotland and Tuscany reflects both where we live now and the thistle and cypress roots behind our name.
         </p>
       </div>
 
       <div class="resource-group">
-        <h3>Cities &amp; Travel Organizations</h3>
+        <h3>Cities &amp; Destination Guides</h3>
         <p>
-          City guides, cultural institutions, and travel organizations that help map out neighborhoods, regional routes, and destination context.
+          Official city visitor portals for neighborhoods, cultural institutions, accommodations,
+          and local calendars.
         </p>
+        <ul>
+          <li>
+            <a href="https://www.visitpittsburgh.com/" target="_blank" rel="noopener noreferrer">VisitPITTSBURGH</a> &mdash; Official city guide for dining, arts, neighborhoods, and weekend stays in Pittsburgh.
+          </li>
+          <li>
+            <a href="https://www.sftravel.com/" target="_blank" rel="noopener noreferrer">San Francisco Travel</a> &mdash; Official destination guide for our longtime home city, covering neighborhoods, arts, dining, and hotels.
+          </li>
+          <li>
+            <a href="https://edinburgh.org/" target="_blank" rel="noopener noreferrer">Forever Edinburgh</a> &mdash; Official city guide for exploring Edinburgh&rsquo;s neighborhoods, festivals, heritage sites, and stays.
+          </li>
+          <li>
+            <a href="https://www.turismo.lucca.it/en/" target="_blank" rel="noopener noreferrer">Turismo Lucca</a> &mdash; Official municipal tourism portal for Lucca&rsquo;s Renaissance walls, historic center, events, and local stays.
+          </li>
+        </ul>
       </div>
 
       <div class="resource-group">
-        <h3>Airports &amp; Transit Hubs</h3>
+        <h3>Airports, Transit Hubs &amp; Traveler Notes</h3>
         <p>
-          Hub information, terminal layouts, and ground-connection references for smoother arrival and departure days.
+          Primary airports and transit hubs we pass through most often&mdash;paired with practical
+          traveler notes we will build out as we document future trips.
+        </p>
+        <ul>
+          <li>
+            <a href="https://flypittsburgh.com/" target="_blank" rel="noopener noreferrer">Pittsburgh International Airport (PIT)</a> &mdash; Official portal for flight status, security wait times, parking, terminal maps, and ground connections in western Pennsylvania.
+          </li>
+          <li>
+            <a href="https://www.flysfo.com/" target="_blank" rel="noopener noreferrer">San Francisco International Airport (SFO)</a> &mdash; Official passenger guide for Bay Area departures, international connections, AirTrain/BART transit, and terminal services.
+          </li>
+        </ul>
+        <p class="house-standard">
+          <strong>Traveler notes (growing log):</strong> We plan to expand this section with firsthand notes on airport layouts, lounges, ground transfers, and additional hubs as we document journeys under Thistle &amp; Cypress.
         </p>
       </div>
     </section>
@@ -426,3 +596,4 @@
   {% include footer.html %}
 
 </body>
+</html>
