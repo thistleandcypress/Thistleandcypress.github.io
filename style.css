@@ -618,9 +618,12 @@ body.kitchen-page.wine-page .post-card {
   color: #6b625c;
 }
 
-.post-back a::before {
-  content: "← ";
-  margin-right: 0.25rem;
+.post-back a.post-forward::before {
+  content: none;
+}
+
+.post-back a.post-forward::after {
+  content: " →";
 }
 
 /* ------------------------------------------
