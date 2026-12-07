@@ -629,6 +629,59 @@ body.kitchen-page.wine-page .post-card {
 .post-back a.post-forward::after {
   content: " →";
 }
+.post-closing-nav {
+  max-width: var(--tc-reading);
+  margin: 2.75rem auto 0;
+}
+
+.post-companion {
+  padding: 1.25rem 0;
+  border-top: 1px solid var(--tc-line);
+  border-bottom: 1px solid var(--tc-line);
+  text-align: center;
+}
+
+.post-companion .eyebrow {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: var(--tc-plum);
+  font-family: "Source Sans 3", Georgia, sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.post-companion-link {
+  color: var(--tc-ink);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(47, 42, 38, 0.25);
+  padding-bottom: 0.15rem;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.post-companion-link::after {
+  content: " →";
+}
+
+.post-companion-link:hover {
+  color: var(--tc-green);
+  border-bottom-color: var(--tc-green);
+}
+
+.post-closing-nav .post-back {
+  margin: 1rem 0 0;
+  padding: 0;
+  border-top: 0;
+  max-width: none;
+}
+
+.post-closing-nav .post-back a + a.post-forward {
+  margin-top: 0.55rem;
+}
 
 /* ------------------------------------------
    ABOUT PAGE SPECIFIC
