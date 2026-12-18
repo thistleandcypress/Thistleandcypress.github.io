@@ -12,18 +12,18 @@
 
 <meta name="author" content="Thistle &amp; Cypress">
 
-<link rel="canonical" href="/kitchen/baking/BMB.html">
+<link rel="canonical" href="https://thistleandcypress.com/kitchen/baking/BMB.html">
 
 <meta property="og:type" content="article">
 <meta property="og:title" content="Brutti ma Buoni Cookies — Che Fico Memory &amp; Hazelnut Recipe | Thistle &amp; Cypress">
 <meta property="og:description" content="An Italian cookie, a San Francisco memory, and our evolving attempt to recreate the nutty, chewy, fennel-kissed version we remember from Che Fico.">
-<meta property="og:image" content="../images/CF-BMB.jpg">
-<meta property="og:url" content="/kitchen/baking/BMB.html">
+<meta property="og:image" content="https://thistleandcypress.com/kitchen/images/CF-BMB.jpg">
+<meta property="og:url" content="https://thistleandcypress.com/kitchen/baking/BMB.html">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Brutti ma Buoni Cookies — Che Fico Memory &amp; Hazelnut Recipe | Thistle &amp; Cypress">
 <meta name="twitter:description" content="An Italian cookie, a San Francisco memory, and our evolving attempt to recreate the nutty, chewy, fennel-kissed version we remember from Che Fico.">
-<meta name="twitter:image" content="../images/CF-BMB.jpg">
+<meta name="twitter:image" content="https://thistleandcypress.com/kitchen/images/CF-BMB.jpg">
 
 <link rel="stylesheet" href="../../style.css">
 
@@ -34,9 +34,10 @@
   "headline": "Brutti ma Buoni Cookies — Che Fico Memory & Hazelnut Recipe",
   "description": "Explore Brutti ma Buoni cookies—the chewy hazelnut and fennel-kissed Italian cookie we fell for at Che Fico—and how gentle stovetop cooking shapes the texture.",
   "image": [
-    "../images/CF-BMB.jpg",
-    "../images/BMB.jpg"
+    "https://thistleandcypress.com/kitchen/images/CF-BMB.jpg",
+    "https://thistleandcypress.com/kitchen/images/BMB.jpg"
   ],
+  "dateModified": "2026-12-18",
   "author": {
     "@type": "Organization",
     "name": "Thistle & Cypress"
@@ -47,7 +48,7 @@
   },
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "/kitchen/baking/BMB.html"
+    "@id": "https://thistleandcypress.com/kitchen/baking/BMB.html"
   },
   "articleSection": "Kitchen",
   "keywords": [
@@ -62,16 +63,38 @@
 }
 </script>
 
+<style>
+/* Story-page-specific styling */
+.section-media {
+    text-align: center;
+    margin: 2.5rem auto;
+}
+
+.section-media img {
+    max-width: 640px;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 0 auto 0.75rem;
+    display: block;
+}
+
+.section-media figcaption {
+    font-size: 0.9rem;
+    color: #6b625c;
+    font-style: italic;
+    margin-top: 0.5rem;
+}
+</style>
 </head>
 
 <body class="kitchen-page">
 
 <!-- Global Navigation -->
-
-<nav>
+<nav aria-label="Main Navigation">
 <a href="/">Home</a>
 <a href="/about.html">About</a>
-<a href="/kitchen/index.html" class="active">Kitchen</a>
+<a href="/kitchen/index.html" class="active" aria-current="page">Kitchen</a>
 <a href="/garden/index.html">Garden</a>
 <a href="/craft/index.html">Craft</a>
 <a href="/rhythm/index.html">Rhythm</a>
@@ -79,10 +102,9 @@
 </nav>
 
 <!-- Kitchen Sub-Navigation -->
-
-<nav class="subnav">
+<nav class="subnav" aria-label="Kitchen Sections">
 <a href="../index.html">Kitchen</a>
-<a href="index.html" class="active">Baking</a>
+<a href="index.html" class="active" aria-current="page">Baking</a>
 <a href="../cooking/index.html">Cooking</a>
 <a href="../essential-tools/index.html">Essential Tools</a>
 <a href="../new-finds/index.html">New Finds</a>
@@ -91,7 +113,6 @@
 </nav>
 
 <!-- Hero -->
-
 <header class="hero">
 <div class="hero-inner">
 
@@ -116,26 +137,24 @@ of how much a recipe can change before it becomes something new.
 <p>
 There's a kind of Italian cookie that doesn't bother pretending to be
 beautiful. <em>Brutti ma Buoni</em> — "Ugly but Good" — is all craggy
-edges, toasted nuts, and rustic confidence. The name says almost
-everything you need to know: these aren't cookies designed for the
-display case. Their appeal is what happens when you break one open
-and taste it.
+edges, toasted nuts, and rustic confidence. Their appeal isn't in the
+display case; it's what happens when you break one open and taste it.
 </p>
 
 <p>
 My first real introduction to them wasn't in Italy, but at
-<a href="https://www.chefico.com" target="_blank" rel="noopener">
-Che Fico</a> in San Francisco, where they arrived quietly with the
-check. No fanfare, no flourish — just a small, perfect bite that
-somehow tasted even better with coffee the next morning.
+<a href="https://www.chefico.com" target="_blank" rel="noopener">Che Fico</a>
+in San Francisco, where they arrived quietly with the check. No fanfare,
+no flourish — just a small, perfect bite that somehow tasted even better
+with coffee the next morning.
 </p>
 
-<figure class="story-image">
+<figure class="section-media">
 <img
 src="../images/CF-BMB.jpg"
 alt="Craggy, toasted hazelnut Brutti ma Buoni cookies served on a small plate alongside the restaurant check at Che Fico in San Francisco"
-loading="lazy"
 >
+<figcaption>The inspiration: Che Fico's fennel-kissed Brutti ma Buoni arriving with the check in San Francisco.</figcaption>
 </figure>
 
 <p>
@@ -150,192 +169,104 @@ pastry kitchen knew exactly what they were doing.
 
 <p>
 The more you learn about Brutti ma Buoni, the harder it becomes to
-talk about <em>the</em> recipe. There isn't really one.
+talk about <em>the</em> recipe. There isn't really one. Found across
+Italy — with particularly strong traditions in Piemonte and Lombardia —
+every region and bakery brings its own interpretation: hazelnuts or
+almonds, crisp and meringue-light or dense and chewy, kissed with
+citrus, vanilla, or spice.
 </p>
 
 <p>
-Brutti ma Buoni are found in several parts of Italy, with particularly
-strong traditions in the north, including Piemonte and Lombardia, and
-with other regional versions appearing farther south. The exact
-origin is part of the fun: different places have their own histories,
-their own names, and their own ideas about what makes a good one.
-</p>
-
-<p>
-Some versions are made with hazelnuts, others with almonds or
-different nuts. Some are lighter and more meringue-like; others are
-dense and chewy. Flavorings change, too. Citrus, vanilla, spices,
-and other aromatic touches can all find their way into the mixture.
-What looks like one cookie from a distance is really a family of
-cookies once you start paying attention.
-</p>
-
-<p>
-That is one of the things I love about Italian cooking. Tradition
-doesn't always mean one recipe written in stone. A dish can belong
-to a region, a family, or a particular bakery while still leaving
-room for interpretation. The ingredients may be simple, but the
-decisions made along the way become part of the identity.
-</p>
-
-<p>
-Brutti ma Buoni are a wonderful introduction to that idea. They don't
-need elaborate decoration. They don't even particularly care what
-they look like. What matters is the relationship between toasted
-nuts, sugar, egg whites, heat, and technique.
+That is one of the things I love most about Italian baking. Tradition
+isn't a formula written in stone; it's a conversation between simple
+ingredients — toasted nuts, sugar, egg whites, and heat — and the
+decisions you make along the way.
 </p>
 
 <h2>Small Changes, Very Different Cookies</h2>
 
 <p>
-Once you start making them, you discover just how much those choices
-matter.
+Once you start making them, you discover just how much those small
+choices matter. Three egg whites give you a denser, chewier cookie with
+toasted nuts front and center; four egg whites add lift and a lighter
+bite. Less sugar lets the hazelnuts lead; more sugar brings sweetness
+and caramelization. Even how finely you chop the nuts shifts the entire
+experience — keeping <a href="../essential-tools/index.html">reliable everyday prep tools</a>
+within reach keeps the texture steady from batch to batch.
 </p>
 
 <p>
-Three egg whites and four egg whites may both produce perfectly good
-Brutti ma Buoni, but they don't necessarily produce the same cookie.
-Less egg white gives you a denser, chewier mixture with more of the
-nuts at the center of the experience. More egg white creates a little
-more lift and a lighter result.
-</p>
-
-<p>
-The amount of sugar changes the balance, too. Less sugar lets the
-toasted hazelnuts come forward. More sugar brings additional
-sweetness and more opportunity for caramelization. Even the way the
-nuts are chopped changes what you notice when you take a bite; keeping
-reliable everyday prep tools within reach makes chopping consistent and keeps the mix-in texture
-steady from batch to batch.
-</p>
-
-<p>
-And then there is the cooking.
-</p>
-
-<p>
-That part is easy to overlook if you're expecting a conventional
-meringue cookie. In versions like the one we're making, the mixture
-is cooked gently on the stovetop before it ever reaches the oven.
-Slowly, it loses moisture and becomes thick enough to hold its shape.
-The result is much more compact and chewy than the puffed, airy
-cookie we first made at home.
-</p>
-
-<p>
-This is where technique becomes tradition. The ingredients may look
-familiar, but the method tells you what kind of cookie you're actually
-making.
-</p>
-
-<p>
-And that is why a recipe like this is worth paying attention to. The
-goal isn't simply to reproduce a list of ingredients. It's to
-understand what each ingredient and each step is doing, and then
-decide which version you want to make.
+And then there is the stovetop step. Easy to overlook if you're
+expecting a conventional meringue, the mixture is cooked gently over
+heat before it ever reaches the oven. Slowly, it loses moisture and
+thickens until it holds its shape — turning what could be a puffed,
+airy cookie into something compact, nutty, and deeply chewy.
 </p>
 
 <h2>Che Fico, and an Unfinished Visit</h2>
 
 <p>
 We never got the chance to go back to Che Fico before we left
-San Francisco.
+San Francisco. On June 11, 2026, a fire that began in the neighboring
+Foghorn Taproom spread to Che Fico's roof area and forced a four-month
+closure before the restaurant reopened on Divisadero on Sunday,
+October 18, 2026. No one was injured during the incident.
 </p>
 
 <p>
-On June 11, 2026, a fire that began in the neighboring Foghorn Taproom
-spread to Che Fico's roof area and forced a four-month closure before
-the restaurant reopened on Divisadero on Sunday, October 18, 2026. No
-one was injured during the incident.
-</p>
-
-<p>
-There are restaurants you remember because of a spectacular meal.
-There are others you remember because of something much smaller: a
-particular table, a dish you weren't expecting, or a cookie that
-arrived with the check.
-</p>
-
-<p>
-Che Fico is one of those places for us. We left San Francisco with
-the memory but never got the chance for that last visit.
-</p>
-
-<p>
-When we go back to the city, we'll go back to Che Fico. Now that
-they're open again on Divisadero, we'll make our way back, sit down,
-order something wonderful, and see whether those little Brutti ma
-Buoni are still waiting at the end.
+Some restaurants stick with you for a grand meal; others stick with you
+for a tiny cookie arriving at the end of the night. When we return to
+the city, we'll make our way back to Divisadero, sit down, order
+something wonderful, and see whether those little Brutti ma Buoni are
+still waiting with the check.
 </p>
 
 <h2>Our Version</h2>
 
 <p>
-Last Christmas, I tried to recreate them.
+Last Christmas, I tried to recreate them from an online recipe. The
+ingredients looked right, yet the cookies puffed too high, spread too
+wide, and lacked the tight, chewy structure I remembered. They were
+good — just not <em>those</em> cookies.
 </p>
 
 <p>
-I found a recipe online that looked promising — similar ingredients,
-similar method — but it leaned more toward meringue. The cookies
-puffed more, spread more, and lacked the tight, chewy structure I
-remembered from Che Fico. They were good, but not <em>those</em>
-cookies.
+That first attempt clarified what we actually wanted in
+<a href="../recipe/BMB.html">our Brutti ma Buoni recipe</a>: toasted
+hazelnuts as the main event, restrained sweetness, small two-bite
+shapes, and just enough fennel for subtle warmth without wandering into
+pizzelle territory.
 </p>
 
-<p>
-And they were definitely larger than the tiny, confident bites we'd
-been given with the check.
-</p>
-
-<p>
-That first attempt sent me back to the question that makes these
-cookies so interesting in the first place: which Brutti ma Buoni were
-we actually trying to make?
-</p>
-
-<p>
-The answer became clearer as we experimented. We wanted the toasted
-hazelnuts to be the main event. We wanted the sweetness restrained.
-We wanted the cookies small. We wanted enough fennel to give them
-that subtle aromatic warmth, but not so much that they wandered into
-pizzelle territory. And most importantly, we wanted that dense,
-chewy texture rather than a cloud of meringue.
-</p>
-
-<figure class="story-image">
+<figure class="section-media">
 <img
 src="../images/BMB.jpg"
 alt="Finished homemade Thistle & Cypress Brutti ma Buoni cookies baked to a golden, craggy hazelnut finish"
 loading="lazy"
 >
+<figcaption>Our kitchen's batch: craggy, golden, and leaning closer to Che Fico's chewy texture.</figcaption>
 </figure>
 
 <p>
-So this recipe isn't presented as <em>the</em> Brutti ma Buoni recipe.
-It is our attempt at a particular one — the cookie we remember from
-Che Fico, filtered through our own kitchen and our own experiments.
-</p>
-
-<p>
-That feels appropriate for a cookie with so many Italian variations.
-Tradition gives you the starting point. Your kitchen gives you the
-rest.
+So this isn't presented as <em>the</em> Brutti ma Buoni recipe. It's
+our attempt at a particular one — the cookie we remember from Che Fico,
+filtered through our own kitchen. Tradition gives you the starting
+point. Your kitchen gives you the rest.
 </p>
 
 </article>
 
 <nav class="post-next-steps screen-only" aria-label="Next steps">
 <div class="post-back">
-<a href="../recipe/BMB.html" class="post-forward">Ready to try it? Head to the recipe</a>
-<a href="../essential-tools/index.html" class="post-forward">Curious which heavy-duty pans and ingredients earned a permanent spot in our kitchen? See what we trust in Essential Tools</a>
-<a href="index.html">Back to Baking</a>
+<a href="../recipe/BMB.html" class="post-forward">Get the Brutti ma Buoni Recipe &rarr;</a>
+<a href="../essential-tools/index.html" class="post-forward">Shop Baking Sheets &amp; Essential Tools &rarr;</a>
+<a href="index.html">&larr; Back to Baking</a>
 </div>
 </nav>
 
 </main>
 
 <!-- Footer Include -->
-
 {% include footer.html %}
 
 </body>
