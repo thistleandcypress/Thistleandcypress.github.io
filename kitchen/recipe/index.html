@@ -5,41 +5,37 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Recipes – Thistle & Cypress | Complete Dishes, Seasonal Meals & Traditional Recipes</title>
- 
+  <title>Recipes – Thistle &amp; Cypress | Complete Dishes, Seasonal Meals &amp; Traditional Recipes</title>
+
   <meta name="description" content="Everyday dishes and seasonal meals shaped by process, place, and the rhythm of home cooking — a curated collection of complete recipes organized and ready to make.">
-  <meta name="author" content="Thistle & Cypress">
+  <meta name="author" content="Thistle &amp; Cypress">
   <meta name="keywords" content="seasonal recipes, traditional recipes, pasta recipes, baking recipes, home cooking, Italian recipes, family recipes">
   <meta name="theme-color" content="#faf8f5">
- 
-  <!-- Canonical URL -->
-  <link rel="canonical" href="https://thistleandcypress.github.io/thistleandcypress.com/kitchen/recipes/">
 
-  <!-- OpenGraph Metadata -->
-  <meta property="og:title" content="Recipes – Thistle & Cypress | Seasonal Meals & Traditional Recipes">
+  <link rel="canonical" href="https://thistleandcypress.com/kitchen/recipe/">
+
+  <meta property="og:title" content="Recipes – Thistle &amp; Cypress | Seasonal Meals &amp; Traditional Recipes">
   <meta property="og:description" content="Everyday dishes and seasonal meals shaped by process, place, and the rhythm of home cooking.">
-  <meta property="og:image" content="https://thistleandcypress.github.io/thistleandcypress.com/OG-image-F.jpg">
-  <meta property="og:url" content="https://thistleandcypress.github.io/thistleandcypress.com/kitchen/recipes/">
-  <meta property="og:type" content="article">
-  <meta property="og:site_name" content="Thistle & Cypress">
+  <meta property="og:image" content="https://thistleandcypress.com/OG-image-F.jpg">
+  <meta property="og:url" content="https://thistleandcypress.com/kitchen/recipe/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Thistle &amp; Cypress">
 
-  <!-- Twitter Metadata -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Recipes – Thistle & Cypress | Seasonal Meals & Traditional Recipes">
+  <meta name="twitter:title" content="Recipes – Thistle &amp; Cypress | Seasonal Meals &amp; Traditional Recipes">
   <meta name="twitter:description" content="Everyday dishes and seasonal meals shaped by process, place, and the rhythm of home cooking.">
-  <meta name="twitter:image" content="https://thistleandcypress.github.io/thistleandcypress.com/OG-image-F.jpg">
+  <meta name="twitter:image" content="https://thistleandcypress.com/OG-image-F.jpg">
 
   <link rel="icon" type="image/jpeg" href="../../Favicon.jpg">
   <link rel="stylesheet" href="../../style.css">
 
-  <!-- JSON-LD: Website -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Thistle & Cypress",
-    "url": "https://thistleandcypress.github.io/thistleandcypress.com/",
-    "description": "A seasonal, home-centered project rooted in land, food, craft, and rhythm.",
+    "@type": "CollectionPage",
+    "name": "Recipes",
+    "description": "A collection of complete dishes and seasonal meals shaped by process, place, and the rhythm of home cooking.",
+    "url": "https://thistleandcypress.com/kitchen/recipe/",
     "publisher": {
       "@type": "Organization",
       "name": "Thistle & Cypress"
@@ -47,96 +43,75 @@
   }
   </script>
 
-  <!-- JSON-LD: Breadcrumbs -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "Home",
-        "item": "https://thistleandcypress.github.io/thistleandcypress.com/"
-      },
-      {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "Kitchen",
-        "item": "https://thistleandcypress.github.io/thistleandcypress.com/kitchen/"
-      },
-      {
-        "@type": "ListItem",
-        "position": 3,
-        "name": "Recipes",
-        "item": "https://thistleandcypress.github.io/thistleandcypress.com/kitchen/recipes/"
+  <style>
+    .recipe-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1rem;
+      align-items: center;
+      justify-content: space-between;
+      margin: 1.5rem 0 2rem;
+    }
+    .recipe-search {
+      flex: 1 1 240px;
+      padding: 0.6rem 0.85rem;
+      border: 1px solid #d5cdc3;
+      border-radius: 6px;
+      background: #fff;
+      font-size: 0.95rem;
+      color: #3f3834;
+    }
+    .recipe-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+    .filter-btn {
+      padding: 0.45rem 0.8rem;
+      border: 1px solid #cfc6ba;
+      border-radius: 999px;
+      background: #f5f1eb;
+      color: #4a423d;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .filter-btn.is-active {
+      background: #4a423d;
+      color: #faf8f5;
+      border-color: #4a423d;
+    }
+    .recipe-group {
+      margin-bottom: 2.5rem;
+    }
+    .recipe-group-heading {
+      margin: 0 0 1rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid #e2dcd5;
+      font-size: 1.25rem;
+      color: #3f3834;
+    }
+    .recipe-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+    @media (max-width: 720px) {
+      .recipe-grid {
+        grid-template-columns: 1fr;
       }
-    ]
-  }
-  </script>
-
-  <!-- JSON-LD: CollectionPage -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "CollectionPage",
-    "name": "Recipes",
-    "description": "A collection of complete dishes and seasonal meals shaped by process, place, and the rhythm of home cooking.",
-    "url": "https://thistleandcypress.github.io/thistleandcypress.com/kitchen/recipes/",
-    "isPartOf": {
-      "@type": "WebSite",
-      "name": "Kitchen",
-      "url": "https://thistleandcypress.github.io/thistleandcypress.com/kitchen/"
-    },
-    "about": [
-      { "@type": "Thing", "name": "Seasonal Recipes" },
-      { "@type": "Thing", "name": "Traditional Dishes" },
-      { "@type": "Thing", "name": "Home Cooking" }
-    ]
-  }
-  </script>
-
-  <!-- JSON-LD: ItemList (Recipe Articles) -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ItemList",
-    "itemListElement": [
-      {
-        "@type": "Recipe",
-        "position": 1,
-        "name": "Agnolotti Dough & Filling",
-        "description": "A hand‑worked pasta dough and simple filling — a quiet, process‑driven recipe rooted in tradition and repetition.",
-        "url": "https://thistleandcypress.github.io/thistleandcypress.com/kitchen/recipes/tortelli-agnolotti.html",
-        "image": "https://thistleandcypress.github.io/thistleandcypress.com/kitchen/images/NY Pasta Prep.jpeg",
-        "author": { "@type": "Organization", "name": "Thistle & Cypress" }
-      },
-      {
-        "@type": "Recipe",
-        "position": 2,
-        "name": "Rick's No Nuts Banana Bread",
-        "description": "A cozy, nut‑free banana bread with big flavor, easy technique, and that unmistakable your life is together aroma.",
-        "url": "https://thistleandcypress.github.io/thistleandcypress.com/kitchen/recipes/Rick-B-Bread.html",
-        "image": "https://thistleandcypress.github.io/thistleandcypress.com/kitchen/images/Banana-Bread-Profile.jpg",
-        "author": { "@type": "Organization", "name": "Thistle & Cypress" }
-      },
-      {
-        "@type": "Recipe",
-        "position": 3,
-        "name": "Thistle and Cypress Brutti ma Buoni",
-        "description": "This is an excellent Italian cookie that marries meringue with hazelnuts and just a hint of fennel.",
-        "url": "https://thistleandcypress.github.io/thistleandcypress.com/kitchen/recipes/BMB.html",
-        "image": "https://thistleandcypress.github.io/thistleandcypress.com/kitchen/images/Christmas Eve Pasta Cookies and Flour.jpg",
-        "author": { "@type": "Organization", "name": "Thistle & Cypress" }
-      }
-    ]
-  }
-  </script>
+    }
+    .recipe-empty {
+      display: none;
+      padding: 1.5rem;
+      text-align: center;
+      color: #6b625c;
+      font-style: italic;
+    }
+  </style>
 </head>
 
 <body class="kitchen-page">
 
-  <!-- Hero -->
   <header class="hero" role="banner">
     <div class="hero-inner">
       <h1>Recipes</h1>
@@ -145,429 +120,267 @@
     </div>
   </header>
 
-  <!-- Global Navigation -->
   <nav role="navigation" aria-label="Primary navigation">
     <a href="/">Home</a>
     <a href="/about.html">About</a>
-    <a href="/kitchen/" class="active" aria-current="page">Kitchen</a>
-    <a href="/garden/">Garden</a>
-    <a href="/craft/">Craft</a>
-    <a href="/rhythm/">Rhythm</a>
-    <a href="/wine-travel/">Wine & Travel</a>
+    <a href="/kitchen/index.html" class="active" aria-current="page">Kitchen</a>
+    <a href="/garden/index.html">Garden</a>
+    <a href="/craft/index.html">Craft</a>
+    <a href="/rhythm/index.html">Rhythm</a>
+    <a href="/wine-travel/index.html">Wine &amp; Travel</a>
   </nav>
 
-  <!-- Kitchen Sub-Navigation -->
   <nav class="subnav" role="navigation" aria-label="Kitchen sections">
     <a href="../index.html">Kitchen</a>
     <a href="../baking/index.html">Baking</a>
     <a href="../cooking/index.html">Cooking</a>
     <a href="index.html" class="active" aria-current="page">Recipes</a>
     <a href="../essential-tools/index.html">Essential Tools</a>
-    <a href="../tips-tricks/index.html">Tips & Tricks</a>
+    <a href="../tips-tricks/index.html">Tips &amp; Tricks</a>
     <a href="../new-finds/index.html">New Finds</a>
   </nav>
 
   <main role="main">
 
-<section class="welcome-text">
+    <section class="welcome-text">
       <p>
-        Every recipe here has earned its keep in our own kitchen—built around fresh seasonal produce, good oils, vibrant spices, and dependable flours so simple ingredients carry real depth of flavor. We test each dish for clear steps and reliable results, pairing practical prep and resting habits with honest notes from the stove and oven.
-      </p>
-      <p>
-        Whether you are putting together a cozy soup or weeknight meal, baking a holiday bread basket, or making a requested batch of cookies, start here when you are ready to cook or bake.
+        Every recipe here has earned its keep in our own kitchen—built around fresh seasonal produce, good oils, vibrant spices, and dependable flours so simple ingredients carry real depth of flavor.
       </p>
     </section>
 
-    <div class="post-list">
-
-      <!-- Agnolotti Recipe -->
-      <article class="post-card" itemscope itemtype="https://schema.org/Recipe">
-        <a href="tortelli-agnolotti.html" itemprop="url">
-          <img 
-            src="../images/NY Pasta Prep.jpeg" 
-            alt="Fresh pasta dough and filling preparation on the counter"
-            class="post-thumb"
-            itemprop="image"
-            loading="lazy"
-          >
-          <h2 itemprop="name">Agnolotti Dough & Filling</h2>
-          <p class="excerpt" itemprop="description">
-            A hand‑worked pasta dough and simple fillings — a quiet, process‑driven recipe rooted in tradition and repetition.
-          </p>
-        </a>
-      </article>
-
-      <!-- Rick's Banana Bread -->
-      <article class="post-card" itemscope itemtype="https://schema.org/Recipe">
-        <a href="Rick-B-Bread.html" itemprop="url">
-          <img 
-            src="../images/Banana-Bread-Profile.jpg"
-            alt="Banana bread loaf on a cutting board"
-            class="post-thumb"
-            itemprop="image"
-            loading="lazy"
-          >
-          <h2 itemprop="name">Rick's "No Nuts" Banana Bread</h2>
-          <p class="excerpt" itemprop="description">
-            A cozy, nut‑free banana bread with big flavor, easy technique, and that unmistakable "your life is together" aroma.
-          </p>
-        </a>
-      </article>
-
-      <!-- Brutti ma Buoni -->
-      <article class="post-card" itemscope itemtype="https://schema.org/Recipe">
-        <a href="BMB.html" itemprop="url">
-          <img 
-            src="../images/Christmas Eve Pasta Cookies and Flour.jpg"
-            alt="Italian hazelnut cookies cooling on a rack"
-            class="post-thumb"
-            itemprop="image"
-            loading="lazy"
-          >
-          <h2 itemprop="name">Thistle and Cypress Brutti ma Buoni</h2>
-          <p class="excerpt" itemprop="description">
-            This is an excellent Italian cookie that marries meringue with hazelnuts and just a hint of fennel.
-          </p>
-        </a>
-      </article>
-
-<!-- Bolognese -->
-      <article class="post-card" itemscope itemtype="https://schema.org/Recipe">
-        <a href="Bolognese.html" itemprop="url">
-          <img 
-            src="../images/Bolognese.jpg" 
-            alt="A new version of an Italian classic."
-            class="post-thumb"
-            itemprop="image"
-            loading="lazy"
-          >
-          <h2 itemprop="name">Rick's Reinvented Bolognese</h2>
-          <p class="excerpt" itemprop="description">
-            A rework of a classic sauce using turkey and fresh ingredients.
-          </p>
-        </a>
-      </article>
-
-      <!-- RPGSoup -->
-      <article class="post-card" itemscope itemtype="https://schema.org/Recipe">
-        <a href="RPGSoup.html" itemprop="url">
-          <img 
-            src="../images/RPGSoup2.jpg"
-            alt="Finished product on the stove"
-            class="post-thumb"
-            itemprop="image"
-            loading="lazy"
-          >
-          <h2 itemprop="name">Rick's Roasted Red Pepper, Potato, and Garbanzo Bean Soup</h2>
-          <p class="excerpt" itemprop="description">
-            A cozy, hearty soup with that "your life is together" aroma.
-          </p>
-        </a>
-      </article>
-
-      <!-- Pasta Dough -->
-      <article class="post-card" itemscope itemtype="https://schema.org/Recipe">
-        <a href="pasta-dough.html" itemprop="url">
-          <img 
-            src="../images/fresh-dough.jpg"
-            alt="Freshly rolled pasta"
-            class="post-thumb"
-            itemprop="image"
-            loading="lazy"
-          >
-          <h2 itemprop="name">Basic Pasta Dough to Get You Started!</h2>
-          <p class="excerpt" itemprop="description">
-            This is a reliable all-purpose version for just about any type of pasta.
-          </p>
-        </a>
-      </article>
-      
-      <!-- Pasta Dough -->
-      <article class="post-card" itemscope itemtype="https://schema.org/Recipe">
-        <a href="tuna.html" itemprop="url">
-          <img 
-            src="../images/Tuna 3.jpg"
-            alt="Elevated tuna salad"
-            class="post-thumb"
-            itemprop="image"
-            loading="lazy"
-          >
-          <h2 itemprop="name">Elevated and healthy Italian tuna salad</h2>
-          <p class="excerpt" itemprop="description">
-            Good quality ingredients and a pantry staple come together to elevate your lunch!
-          </p>
-        </a>
-      </article>
-
-      <!-- SARV Bisque -->
-      <article class="post-card" itemscope itemtype="https://schema.org/Recipe">
-        <a href="SARV-bisque.html" itemprop="url">
-          <img 
-            src="../images/SARV-Bisque1.jpg"
-            alt="Smoky Adobo & Root Vegetable Bisque"
-            class="post-thumb"
-            itemprop="image"
-            loading="lazy"
-          >
-          <h2 itemprop="name">Smoky Adobo & Root Vegetable Bisque</h2>
-          <p class="excerpt" itemprop="description">
-            Turn your pantry and fridge "must-use" items into something amazing!
-          </p>
-        </a>
-      </article>
-      
-      <!-- Egg Bites -->
-      <article class="post-card" itemscope itemtype="https://schema.org/Recipe">
-        <a href="egg-cup.html" itemprop="url">
-          <img 
-            src="../images/egg-cup-3.jpg"
-            alt="Yummy Egg Cup Bites"
-            class="post-thumb"
-            itemprop="image"
-            loading="lazy"
-          >
-          <h2 itemprop="name">Egg Cup Bites</h2>
-          <p class="excerpt" itemprop="description">
-            A quick and easy way to keep breakfast from being boring.
-          </p>
-        </a>
-      </article> 
-    
-    <!-- House Vinaigrette -->
-      <article class="post-card" itemscope itemtype="https://schema.org/Recipe">
-        <a href="vinaigrette.html" itemprop="url">
-          <img 
-            src="../images/vdress1.jpg" 
-            alt="Thistle & Cypress House Vinaigrette" 
-            class="post-thumb" 
-            itemprop="image" 
-            loading="lazy"
-          >
-          <h2 itemprop="name">House Vinaigrette</h2>
-          <p class="excerpt" itemprop="description">
-            Our daily standard—an uncomplicated, dependable dressing that lets your salad contents shine.
-          </p>
-        </a>
-      </article>
-
-      <!-- Buttermilk Biscuits -->
-    <article class="post-card" itemscope itemtype="https://schema.org/Recipe">
-    <a href="Biscuits.html" itemprop="url">
-    <img 
-      src="../images/Biscuit2.jpg" 
-      alt="Thistle & Cypress Buttermilk Biscuits" 
-      class="post-thumb" 
-      itemprop="image" 
-      loading="lazy"
-    >
-    <h2 itemprop="name">Buttermilk Biscuits</h2>
-    <p class="excerpt" itemprop="description">
-      Delicious, flaky biscuits made with Italian 00 flour.
-    </p>
-    </a>
-    </article>
-
-    <!-- Sloppy Ricks -->
-    <article class="post-card" itemscope itemtype="https://schema.org/Recipe">
-    <a href="sloppyrick.html" itemprop="url">
-    <img 
-      src="../images/sr3.jpg" 
-      alt="Sloppy Rick's Healthy Sloppy Joes" 
-      class="post-thumb" 
-      itemprop="image" 
-      loading="lazy"
-    >
-    <h2 itemprop="name">Sloppy Rick's Healthy Sloppy Joes</h2>
-    <p class="excerpt" itemprop="description">
-      A lean, flavorful twist on a classic comfort food.
-    </p>
-    </a>
-    </article>
-
-     <!-- Banging Baked Beans -->
-    <article class="post-card" itemscope itemtype="https://schema.org/Recipe">
-    <a href="bangbeans.html" itemprop="url">
-    <img 
-      src="../images/bbeans6.jpg" 
-      alt="Thistle & Cypress Banging Baked Beans" 
-      class="post-thumb" 
-      itemprop="image" 
-      loading="lazy"
-    >
-    <h2 itemprop="name">Banging Baked Beans</h2>
-    <p class="excerpt" itemprop="description">
-      Take your baked beans to a new level everyone will love!
-    </p>
-    </a>
-    </article>
-
-   <!-- Fall OR Cookies -->
-    <article class="post-card" itemscope itemtype="https://schema.org/Recipe">
-    <a href="Fall-Oatmeal-Raisin.html" itemprop="url">
-    <img 
-      src="../images/SC2.jpg" 
-      alt="Thistle & Cypress Fall Oatmeal Raisin Cookies" 
-      class="post-thumb" 
-      itemprop="image" 
-      loading="lazy"
-    >
-    <h2 itemprop="name">Thistle & Cypress Fall Spice Oatmeal Raisin Cookies</h2>
-    <p class="excerpt" itemprop="description">
-      Mix the flavors of fall with the chewiness of old-fashione oatmeal raisin cookies!
-    </p>
-    </a>
-    </article>  
-  
-    <!-- Braised Chicken Thighs -->
-    <article class="post-card" itemscope itemtype="https://schema.org/Recipe">
-    <a href="CTRecipe.html" itemprop="url">
-    <img 
-      src="../images/braise1.jpg" 
-      alt="Rustic Harvest Chicken Braise" 
-      class="post-thumb" 
-      itemprop="image" 
-      loading="lazy"
-    >
-    <h2 itemprop="name">Rustic Harvest Chicken Braises</h2>
-    <p class="excerpt" itemprop="description">
-      An evolution in one-pot cooking—turning a classic dinner party favorite into a cozy evening standard.
-    </p>
-    </a>
-    </article>  
-   
-    <!-- Spiced Indian Shepherd's Pie -->
-    <article class="post-card" itemscope itemtype="https://schema.org/Recipe">
-    <a href="SISP-recipe.html" itemprop="url">
-    <img 
-      src="../images/SISP2.jpg" 
-      alt="Thistle & Cypress Spiced Shepherds Pie" 
-      class="post-thumb" 
-      itemprop="image" 
-      loading="lazy"
-    >
-    <h2 itemprop="name">Thistle & Cypress Sliced Shepherd's Pie</h2>
-    <p class="excerpt" itemprop="description">
-      An evolution of Nigella Lawson's famous recipe, using ground turkey and fresh ingredients.
-    </p>
-    </a>
-    </article>  
-
-    <!-- Longevity (blue zones) Inspired Fall Veggie Stew -->
-    <article class="post-card" itemscope itemtype="https://schema.org/Recipe">
-    <a href="BZstew-recipe.html" itemprop="url">
-    <img 
-      src="../images/BZstew.jpg" 
-      alt="Longevity-Inspired Fall Veggie Stew" 
-      class="post-thumb" 
-      itemprop="image" 
-      loading="lazy"
-    >
-    <h2 itemprop="name">Thistle & Cypress Longevity-Inspired Fall Veggie Stew</h2>
-    <p class="excerpt" itemprop="description">
-      The 'Three Sisters' meet root veggies in this comforthing fall stew.
-    </p>
-    </a>
-    </article>
-
-    <!-- Oatmeal Gingerbread Cookiess -->
-    <article class="post-card" itemscope itemtype="https://schema.org/Recipe">
-    <a href="OGcookies.html" itemprop="url">
-    <img 
-      src="../images/SC2.jpg" 
-      alt="Thistle & Cypress AI-tested Oatmeal Gingerbread Cookies" 
-      class="post-thumb" 
-      itemprop="image" 
-      loading="lazy"
-    >
-    <h2 itemprop="name">Thistle & Cypress AI-tested Oatmeal Gingerbread Cookie</h2>
-    <p class="excerpt" itemprop="description">
-      The fall-winter cookie mash up challenged by our AI baking expert.
-    </p>
-    </a>
-    </article>
-
-    <!-- Potato and Leek Winter Soup -->
-    <article class="post-card" itemscope itemtype="https://schema.org/Recipe">
-    <a href="LPPSoup-recipe.html" itemprop="url">
-    <img 
-      src="../images/Soup2.jpg" 
-      alt="Thistle & Cypress Winter Potato and Leek Soup" 
-      class="post-thumb" 
-      itemprop="image" 
-      loading="lazy"
-    >
-    <h2 itemprop="name">Thistle & Cypress Winter Potato and Leek Soup</h2>
-    <p class="excerpt" itemprop="description">
-      A cozy 5- to 6-quart Dutch oven soup with optional Italian sausage, uniform food-processed root coins, a puréed potato-and-broth slurry, and a bright splash of acid.
-    </p>
-    </a>
-    </article>
-
-       <article class="post-card" itemscope itemtype="https://schema.org/Article">
-        <a href="rumble-recipe.html" itemprop="url">
-          <img 
-            src="../images/rumble4.JPG" 
-            alt="Explore our first attempt at Rumblethumps!" 
-            class="post-thumb" 
-            itemprop="image" 
-            loading="lazy"
-          >
-          <h2 itemprop="headline">Thistle &amp; Cypress Does Rumblethumps</h2>
-          <p class="excerpt" itemprop="description">
-            A Scottish borders dish that just screams comfort food!
-          </p>
-        </a>
-      </article>
-
-      <article class="post-card" itemscope itemtype="https://schema.org/Article">
-        <a href="molasses-recipe.html" itemprop="url">
-          <img 
-            src="../images/molasses2.jpg" 
-            alt="Thistle &amp; Cypress Soft Ginger-Molasses Cookies" 
-            class="post-thumb" 
-            itemprop="image" 
-            loading="lazy"
-          >
-          <h2 itemprop="headline">Thistle &amp; Cypress Soft Ginger-Molasses Cookies</h2>
-          <p class="excerpt" itemprop="description">
-            Soft, moist blackstrap molasses cookies made with Caputo 00 Pasticceria flour
-          </p>
-        </a>
-      </article>
-
-      <article class="post-card" itemscope itemtype="https://schema.org/Article">
-        <a href="PBC-recipe.html" itemprop="url">
-          <img 
-            src="../images/PBC3.jpg" 
-            alt="Thistle &amp; Cypress Peanut-Forward Peanut Butter Cookies" 
-            class="post-thumb" 
-            itemprop="image" 
-            loading="lazy"
-          >
-          <h2 itemprop="headline">Thistle &amp; Cypress Peanut-Forward Peanut Butter Cookies</h2>
-          <p class="excerpt" itemprop="description">
-            Soft, moist blackstrap molasses cookies made with Caputo 00 Baking flour
-          </p>
-        </a>
-      </article>
-
-      <article class="post-card" itemscope itemtype="https://schema.org/Article">
-        <a href="Cornbread-recipe.html" itemprop="url">
-          <img 
-            src="../images/Cornbread2.jpg" 
-            alt="Semi-Homemade Mini Cornbread Loaves" 
-            class="post-thumb" 
-            itemprop="image" 
-            loading="lazy"
-          >
-          <h2 itemprop="headline">Semi-Homemade Mini Cornbread Loaves</h2>
-          <p class="excerpt" itemprop="description">
-            Taking a shelf-stable gluten-free fix and adding vegetarian or vegan ingredients to develop something even omnivores will love!
-          </p>
-        </a>
-      </article>
-
+    <div class="recipe-controls" aria-label="Filter recipes">
+      <input
+        id="recipe-search"
+        class="recipe-search"
+        type="search"
+        placeholder="Search recipes by name, ingredient, or style…"
+        aria-label="Search recipes"
+      >
+      <div class="recipe-filters" role="group" aria-label="Recipe categories">
+        <button type="button" class="filter-btn is-active" data-filter="all">All (24)</button>
+        <button type="button" class="filter-btn" data-filter="sweet">Cookies &amp; Sweet Treats</button>
+        <button type="button" class="filter-btn" data-filter="bread-pasta">Breads, Rolls &amp; Pasta</button>
+        <button type="button" class="filter-btn" data-filter="savory">Soups, Mains &amp; Dressings</button>
+      </div>
     </div>
+
+    <!-- Cookies & Sweet Treats -->
+    <section class="recipe-group" data-group="sweet" aria-labelledby="group-sweet">
+      <h2 id="group-sweet" class="recipe-group-heading">Cookies &amp; Sweet Treats</h2>
+      <div class="recipe-grid">
+
+        <article class="post-card" data-category="sweet" itemscope itemtype="https://schema.org/Recipe">
+          <a href="bertha-recipe.html" itemprop="url">
+            <img src="../images/bertha5.jpg" alt="Four finished blonde crescent walnut coffee cakes" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="name">Bertha's Heirloom Walnut Crescent Coffee Cakes</h3>
+            <p class="excerpt" itemprop="description">Four sealed walnut-sugar crescents with a 70/30 Caputo 00 dough, proofing-box rises, and a light white drizzle.</p>
+          </a>
+        </article>
+
+        <article class="post-card" data-category="sweet" itemscope itemtype="https://schema.org/Recipe">
+          <a href="Fall-Oatmeal-Raisin.html" itemprop="url">
+            <img src="../images/SC2.jpg" alt="Thistle &amp; Cypress Fall Oatmeal Raisin Cookies" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="name">Thistle &amp; Cypress Fall Spice Oatmeal Raisin Cookies</h3>
+            <p class="excerpt" itemprop="description">Warm fall spices meet the chewiness of classic oatmeal raisin cookies.</p>
+          </a>
+        </article>
+
+        <article class="post-card" data-category="sweet" itemscope itemtype="https://schema.org/Recipe">
+          <a href="molasses-recipe.html" itemprop="url">
+            <img src="../images/molasses2.jpg" alt="Thistle &amp; Cypress Soft Ginger-Molasses Cookies" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="name">Thistle &amp; Cypress Soft Ginger-Molasses Cookies</h3>
+            <p class="excerpt" itemprop="description">Soft, moist blackstrap molasses cookies made with Caputo 00 Pasticceria flour.</p>
+          </a>
+        </article>
+
+        <article class="post-card" data-category="sweet" itemscope itemtype="https://schema.org/Recipe">
+          <a href="OGcookies.html" itemprop="url">
+            <img src="../images/SC2.jpg" alt="Thistle &amp; Cypress AI-tested Oatmeal Gingerbread Cookies" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="name">Thistle &amp; Cypress AI-tested Oatmeal Gingerbread Cookie</h3>
+            <p class="excerpt" itemprop="description">A fall-winter cookie mashup refined through test-kitchen iterations.</p>
+          </a>
+        </article>
+
+        <article class="post-card" data-category="sweet" itemscope itemtype="https://schema.org/Recipe">
+          <a href="PBC-recipe.html" itemprop="url">
+            <img src="../images/PBC3.jpg" alt="Thistle &amp; Cypress Peanut-Forward Peanut Butter Cookies" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="name">Thistle &amp; Cypress Peanut-Forward Peanut Butter Cookies</h3>
+            <p class="excerpt" itemprop="description">Soft, peanut-forward crosshatch cookies made with Caputo 00 Baking flour and a cold rest.</p>
+          </a>
+        </article>
+
+        <article class="post-card" data-category="sweet" itemscope itemtype="https://schema.org/Recipe">
+          <a href="BMB.html" itemprop="url">
+            <img src="../images/Christmas Eve Pasta Cookies and Flour.jpg" alt="Italian hazelnut cookies cooling on a rack" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="name">Thistle and Cypress Brutti ma Buoni</h3>
+            <p class="excerpt" itemprop="description">An Italian cookie marrying meringue with hazelnuts and a hint of fennel.</p>
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Breads, Rolls & Pasta -->
+    <section class="recipe-group" data-group="bread-pasta" aria-labelledby="group-bread-pasta">
+      <h2 id="group-bread-pasta" class="recipe-group-heading">Breads, Rolls &amp; Pasta</h2>
+      <div class="recipe-grid">
+
+        <article class="post-card" data-category="bread-pasta" itemscope itemtype="https://schema.org/Recipe">
+          <a href="tortelli-agnolotti.html" itemprop="url">
+            <img src="../images/NY Pasta Prep.jpeg" alt="Fresh pasta dough and filling preparation on the counter" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="name">Agnolotti Dough &amp; Filling</h3>
+            <p class="excerpt" itemprop="description">A hand-worked pasta dough and simple fillings rooted in tradition and repetition.</p>
+          </a>
+        </article>
+
+        <article class="post-card" data-category="bread-pasta" itemscope itemtype="https://schema.org/Recipe">
+          <a href="pasta-dough.html" itemprop="url">
+            <img src="../images/fresh-dough.jpg" alt="Freshly rolled pasta" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="name">Basic Pasta Dough to Get You Started!</h3>
+            <p class="excerpt" itemprop="description">A reliable all-purpose version for just about any type of pasta.</p>
+          </a>
+        </article>
+
+        <article class="post-card" data-category="bread-pasta" itemscope itemtype="https://schema.org/Recipe">
+          <a href="Biscuits.html" itemprop="url">
+            <img src="../images/Biscuit2.jpg" alt="Thistle &amp; Cypress Buttermilk Biscuits" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="name">Buttermilk Biscuits</h3>
+            <p class="excerpt" itemprop="description">Flaky biscuits made with Italian 00 flour.</p>
+          </a>
+        </article>
+
+        <article class="post-card" data-category="bread-pasta" itemscope itemtype="https://schema.org/Recipe">
+          <a href="Rick-B-Bread.html" itemprop="url">
+            <img src="../images/Banana-Bread-Profile.jpg" alt="Banana bread loaf on a cutting board" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="name">Rick's "No Nuts" Banana Bread</h3>
+            <p class="excerpt" itemprop="description">A cozy, nut-free banana bread with big flavor and easy technique.</p>
+          </a>
+        </article>
+
+        <article class="post-card" data-category="bread-pasta" itemscope itemtype="https://schema.org/Recipe">
+          <a href="Cornbread-recipe.html" itemprop="url">
+            <img src="../images/Cornbread2.jpg" alt="Semi-Homemade Mini Cornbread Loaves" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="name">Semi-Homemade Mini Cornbread Loaves</h3>
+            <p class="excerpt" itemprop="description">A shelf-stable gluten-free base adapted with plant-forward ingredients everyone loves.</p>
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Soups, Mains & Dressings -->
+    <section class="recipe-group" data-group="savory" aria-labelledby="group-savory">
+      <h2 id="group-savory" class="recipe-group-heading">Soups, Mains &amp; Dressings</h2>
+      <div class="recipe-grid">
+
+        <article class="post-card" data-category="savory" itemscope itemtype="https://schema.org/Recipe">
+          <a href="bangbeans.html" itemprop="url">
+            <img src="../images/bbeans6.jpg" alt="Thistle &amp; Cypress Banging Baked Beans" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="name">Banging Baked Beans</h3>
+            <p class="excerpt" itemprop="description">Baked beans elevated for crowd-pleasing depth.</p>
+          </a>
+        </article>
+
+        <article class="post-card" data-category="savory" itemscope itemtype="https://schema.org/Recipe">
+          <a href="egg-cup.html" itemprop="url">
+            <img src="../images/egg-cup-3.jpg" alt="Egg Cup Bites" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="name">Egg Cup Bites</h3>
+            <p class="excerpt" itemprop="description">A quick, reliable way to keep breakfast moving.</p>
+          </a>
+        </article>
+
+        <article class="post-card" data-category="savory" itemscope itemtype="https://schema.org/Recipe">
+          <a href="tuna.html" itemprop="url">
+            <img src="../images/Tuna 3.jpg" alt="Elevated tuna salad" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="name">Elevated and healthy Italian tuna salad</h3>
+            <p class="excerpt" itemprop="description">Pantry staples and quality oils come together for a brighter lunch.</p>
+          </a>
+        </article>
+
+        <article class="post-card" data-category="savory" itemscope itemtype="https://schema.org/Recipe">
+          <a href="vinaigrette.html" itemprop="url">
+            <img src="../images/vdress1.jpg" alt="Thistle &amp; Cypress House Vinaigrette" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="name">House Vinaigrette</h3>
+            <p class="excerpt" itemprop="description">Our daily standard—an uncomplicated dressing that lets greens shine.</p>
+          </a>
+        </article>
+
+        <article class="post-card" data-category="savory" itemscope itemtype="https://schema.org/Recipe">
+          <a href="Bolognese.html" itemprop="url">
+            <img src="../images/Bolognese.jpg" alt="Rick's Reinvented Bolognese" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="name">Rick's Reinvented Bolognese</h3>
+            <p class="excerpt" itemprop="description">A rework of a classic sauce using turkey and fresh ingredients.</p>
+          </a>
+        </article>
+
+        <article class="post-card" data-category="savory" itemscope itemtype="https://schema.org/Recipe">
+          <a href="RPGSoup.html" itemprop="url">
+            <img src="../images/RPGSoup2.jpg" alt="Rick's Roasted Red Pepper, Potato, and Garbanzo Bean Soup" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="name">Rick's Roasted Red Pepper, Potato, and Garbanzo Bean Soup</h3>
+            <p class="excerpt" itemprop="description">A cozy, hearty soup with a comforting aroma.</p>
+          </a>
+        </article>
+
+        <article class="post-card" data-category="savory" itemscope itemtype="https://schema.org/Recipe">
+          <a href="CTRecipe.html" itemprop="url">
+            <img src="../images/braise1.jpg" alt="Rustic Harvest Chicken Braise" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="name">Rustic Harvest Chicken Braises</h3>
+            <p class="excerpt" itemprop="description">An evolution in one-pot cooking—turning a classic into an evening standard.</p>
+          </a>
+        </article>
+
+        <article class="post-card" data-category="savory" itemscope itemtype="https://schema.org/Recipe">
+          <a href="sloppyrick.html" itemprop="url">
+            <img src="../images/sr3.jpg" alt="Sloppy Rick's Healthy Sloppy Joes" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="name">Sloppy Rick's Healthy Sloppy Joes</h3>
+            <p class="excerpt" itemprop="description">A lean, flavorful twist on a classic comfort food.</p>
+          </a>
+        </article>
+
+        <article class="post-card" data-category="savory" itemscope itemtype="https://schema.org/Recipe">
+          <a href="SARV-bisque.html" itemprop="url">
+            <img src="../images/SARV-Bisque1.jpg" alt="Adobo &amp; Root Vegetable Bisque" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="name">Adobo &amp; Root Vegetable Bisque</h3>
+            <p class="excerpt" itemprop="description">Turn pantry and fridge staples into a rich, cold-weather bowl.</p>
+          </a>
+        </article>
+
+        <article class="post-card" data-category="savory" itemscope itemtype="https://schema.org/Recipe">
+          <a href="rumble-recipe.html" itemprop="url">
+            <img src="../images/rumble4.JPG" alt="Thistle &amp; Cypress Does Rumblethumps" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="name">Thistle &amp; Cypress Does Rumblethumps</h3>
+            <p class="excerpt" itemprop="description">A Scottish Borders dish that delivers serious comfort.</p>
+          </a>
+        </article>
+
+        <article class="post-card" data-category="savory" itemscope itemtype="https://schema.org/Recipe">
+          <a href="BZstew-recipe.html" itemprop="url">
+            <img src="../images/BZstew.jpg" alt="Longevity-Inspired Fall Veggie Stew" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="name">Thistle &amp; Cypress Longevity-Inspired Fall Veggie Stew</h3>
+            <p class="excerpt" itemprop="description">Three Sisters ingredients meet root vegetables in a comforting fall stew.</p>
+          </a>
+        </article>
+
+        <article class="post-card" data-category="savory" itemscope itemtype="https://schema.org/Recipe">
+          <a href="SISP-recipe.html" itemprop="url">
+            <img src="../images/SISP2.jpg" alt="Thistle &amp; Cypress Spiced Shepherd's Pie" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="name">Thistle &amp; Cypress Spiced Shepherd's Pie</h3>
+            <p class="excerpt" itemprop="description">An evolution of Nigella Lawson's recipe using ground turkey and fresh ingredients.</p>
+          </a>
+        </article>
+
+        <article class="post-card" data-category="savory" itemscope itemtype="https://schema.org/Recipe">
+          <a href="LPPSoup-recipe.html" itemprop="url">
+            <img src="../images/Soup2.jpg" alt="Thistle &amp; Cypress Winter Potato and Leek Soup" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="name">Thistle &amp; Cypress Winter Potato and Leek Soup</h3>
+            <p class="excerpt" itemprop="description">A 5- to 6-quart Dutch oven soup with uniform root coins, a puréed slurry, and a bright finish.</p>
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+    <p id="recipe-empty" class="recipe-empty">No recipes match that search or filter.</p>
 
     <nav class="post-next-steps screen-only" aria-label="Next steps">
       <div class="post-back">
@@ -578,8 +391,50 @@
 
   </main>
 
-  <!-- Footer Include -->
   {% include footer.html %}
+
+  <script>
+    (function () {
+      const searchInput = document.getElementById('recipe-search');
+      const filterButtons = Array.from(document.querySelectorAll('.filter-btn'));
+      const groups = Array.from(document.querySelectorAll('.recipe-group'));
+      const cards = Array.from(document.querySelectorAll('.post-card'));
+      const emptyMsg = document.getElementById('recipe-empty');
+      let activeFilter = 'all';
+
+      function applyFilters() {
+        const term = (searchInput.value || '').trim().toLowerCase();
+        let visibleTotal = 0;
+
+        cards.forEach((card) => {
+          const matchesCategory = activeFilter === 'all' || card.dataset.category === activeFilter;
+          const matchesText = !term || card.textContent.toLowerCase().includes(term);
+          const show = matchesCategory && matchesText;
+          card.style.display = show ? '' : 'none';
+          if (show) visibleTotal += 1;
+        });
+
+        groups.forEach((group) => {
+          const hasVisible = Array.from(group.querySelectorAll('.post-card')).some(
+            (card) => card.style.display !== 'none'
+          );
+          group.style.display = hasVisible ? '' : 'none';
+        });
+
+        emptyMsg.style.display = visibleTotal === 0 ? 'block' : 'none';
+      }
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeFilter = btn.dataset.filter;
+          filterButtons.forEach((b) => b.classList.toggle('is-active', b === btn));
+          applyFilters();
+        });
+      });
+
+      searchInput.addEventListener('input', applyFilters);
+    })();
+  </script>
 
 </body>
 </html>
