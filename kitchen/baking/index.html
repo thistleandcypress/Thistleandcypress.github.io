@@ -171,4 +171,346 @@
           "headline": "Soft Gingerbread Molasses Cookies",
           "description": "Soft blackstrap molasses cookies with warm spices and a choice of chilling times.",
           "url": "https://thistleandcypress.com/kitchen/baking/molasses-story.html",
-          "image": "
+          "image": "https://thistleandcypress.com/kitchen/images/molasses2.jpg",
+          "author": { "@type": "Organization", "name": "Thistle & Cypress" }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "item": {
+          "@type": "Article",
+          "headline": "Classic Crosshatch Peanut Butter Cookies",
+          "description": "Peanut-forward cookies with crisp crosshatch ridges and soft centers.",
+          "url": "https://thistleandcypress.com/kitchen/baking/PBC-story.html",
+          "image": "https://thistleandcypress.com/kitchen/images/PBC3.jpg",
+          "author": { "@type": "Organization", "name": "Thistle & Cypress" }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "item": {
+          "@type": "Article",
+          "headline": "Semi-Homemade Mini Cornbread Loaves",
+          "description": "Individual holiday loaves made with gluten-free cornbread mix, oat creamer, honey, butter and olive oil.",
+          "url": "https://thistleandcypress.com/kitchen/baking/Cornbread-story.html",
+          "image": "https://thistleandcypress.com/kitchen/images/Cornbread2.jpg",
+          "author": { "@type": "Organization", "name": "Thistle & Cypress" }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
+        "item": {
+          "@type": "Article",
+          "headline": "Bertha's Coffee Cake: Our Evolution of a Slovak Nut Roll",
+          "description": "The story behind Bertha's Coffee Cake and our evolution of a Slovak nut roll.",
+          "url": "https://thistleandcypress.com/kitchen/baking/bertha-story.html",
+          "image": "https://thistleandcypress.com/kitchen/images/bertha5.jpg",
+          "author": { "@type": "Organization", "name": "Thistle & Cypress" }
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    .recipe-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1rem;
+      align-items: center;
+      justify-content: space-between;
+      margin: 1.5rem 0 2rem;
+    }
+    .recipe-search {
+      flex: 1 1 240px;
+      padding: 0.6rem 0.85rem;
+      border: 1px solid #d5cdc3;
+      border-radius: 6px;
+      background: #fff;
+      font-size: 0.95rem;
+      color: #3f3834;
+    }
+    .recipe-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+    .filter-btn {
+      padding: 0.45rem 0.8rem;
+      border: 1px solid #cfc6ba;
+      border-radius: 999px;
+      background: #f5f1eb;
+      color: #4a423d;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .filter-btn.is-active {
+      background: #4a423d;
+      color: #faf8f5;
+      border-color: #4a423d;
+    }
+    .recipe-group {
+      margin-bottom: 2.5rem;
+    }
+    .recipe-group-heading {
+      margin: 0 0 1rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid #e2dcd5;
+      font-size: 1.25rem;
+      color: #3f3834;
+    }
+    .recipe-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+    @media (max-width: 720px) {
+      .recipe-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .recipe-grid .post-card {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+    .recipe-grid .post-card a {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+    .recipe-grid .post-thumb {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      height: auto;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    .recipe-empty {
+      display: none;
+      padding: 1.5rem;
+      text-align: center;
+      color: #6b625c;
+      font-style: italic;
+    }
+  </style>
+</head>
+
+<body class="kitchen-page">
+
+  <!-- Hero -->
+  <header class="hero" role="banner">
+    <div class="hero-inner">
+      <h1>Baking</h1>
+      <p class="tagline">Quiet, intentional baking rooted in process, seasonality, and the small rituals that anchor a home kitchen.</p>
+      <div class="header-divider"></div>
+    </div>
+  </header>
+
+  <!-- Global Navigation -->
+  <nav role="navigation" aria-label="Primary navigation">
+    <a href="/">Home</a>
+    <a href="/about.html">About</a>
+    <a href="/kitchen/index.html" class="active" aria-current="page">Kitchen</a>
+    <a href="/garden/index.html">Garden</a>
+    <a href="/craft/index.html">Craft</a>
+    <a href="/rhythm/index.html">Rhythm</a>
+    <a href="/wine-travel/index.html">Wine &amp; Travel</a>
+  </nav>
+
+  <!-- Kitchen Sub-Navigation -->
+  <nav class="subnav" role="navigation" aria-label="Kitchen sections">
+    <a href="../index.html">Kitchen</a>
+    <a href="index.html" class="active" aria-current="page">Baking</a>
+    <a href="../cooking/index.html">Cooking</a>
+    <a href="../recipe/index.html">Recipes</a>
+    <a href="../essential-tools/index.html">Essential Tools</a>
+    <a href="../tips-tricks/index.html">Tips &amp; Tricks</a>
+    <a href="../new-finds/index.html">New Finds</a>
+  </nav>
+
+  <main role="main">
+
+    <section class="welcome-text">
+      <p>
+        Baking here is equal parts curiosity, repetition, and practicality. We use a digital scale when consistency matters and give doughs and batters time to rest. We bake with <a href="../tips-tricks/Caputo.html">Caputo Italian flours</a>, reaching for Chef’s flour for everyday bakes and Baking flour for a delicate crumb. We also adapt pantry mixes and blend flours when the recipe calls for it.
+      </p>
+      <p>
+        From everyday cookies and quick breads to holiday table staples, each story shares what we learned in our kitchen and links to the recipe.
+      </p>
+    </section>
+
+    <div class="recipe-controls" aria-label="Filter baking stories">
+      <input
+        id="baking-search"
+        class="recipe-search"
+        type="search"
+        placeholder="Search bakes by name, flour, or flavor…"
+        aria-label="Search baking stories"
+      >
+      <div class="recipe-filters" role="group" aria-label="Baking categories">
+        <button type="button" class="filter-btn is-active" data-filter="all">All (9)</button>
+        <button type="button" class="filter-btn" data-filter="cookies">Cookies &amp; Bars</button>
+        <button type="button" class="filter-btn" data-filter="loaves">Quick Breads &amp; Loaves</button>
+        <button type="button" class="filter-btn" data-filter="cakes">Cakes &amp; Shortcakes</button>
+      </div>
+    </div>
+
+    <!-- Cookies & Bars -->
+    <section class="recipe-group" data-group="cookies" aria-labelledby="group-cookies">
+      <h2 id="group-cookies" class="recipe-group-heading">Cookies &amp; Bars</h2>
+      <div class="recipe-grid">
+
+        <article class="post-card" data-category="cookies" itemscope itemtype="https://schema.org/Article">
+          <a href="BMB.html" itemprop="url">
+            <img src="../images/BMB.jpg" alt="Italian hazelnut cookies cooling on a rack" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="headline">Brutti ma Buoni</h3>
+            <p class="excerpt" itemprop="description">Chewy Italian hazelnut cookies with a touch of fennel, inspired by a memory of Che Fico.</p>
+          </a>
+        </article>
+
+        <article class="post-card" data-category="cookies" itemscope itemtype="https://schema.org/Article">
+          <a href="sorc.html" itemprop="url">
+            <img src="../images/SC2.jpg" alt="Fall Oatmeal Raisin Cookies!" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="headline">Fall Spice Oatmeal Raisin Cookies</h3>
+            <p class="excerpt" itemprop="description">Chewy oatmeal raisin cookies with cinnamon, ginger and nutmeg for a generous fall spice blend.</p>
+          </a>
+        </article>
+
+        <article class="post-card" data-category="cookies" itemscope itemtype="https://schema.org/Article">
+          <a href="OGcookies.html" itemprop="url">
+            <img src="../images/OC1.jpg" alt="Oatmeal Raisin Gingerbread Cookies!" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="headline">Brown-Butter Gingerbread Oatmeal Cookies</h3>
+            <p class="excerpt" itemprop="description">Browned butter, dark molasses, oats and plumped raisins bring a gingerbread flavor to these cookies.</p>
+          </a>
+        </article>
+
+        <article class="post-card" data-category="cookies" itemscope itemtype="https://schema.org/Article">
+          <a href="molasses-story.html" itemprop="url">
+            <img src="../images/molasses2.jpg" alt="Soft, crinkled blackstrap molasses cookies cooling on a rack" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="headline">Soft Gingerbread Molasses Cookies</h3>
+            <p class="excerpt" itemprop="description">Soft blackstrap molasses cookies with warm spices and a choice of chilling times.</p>
+          </a>
+        </article>
+
+        <article class="post-card" data-category="cookies" itemscope itemtype="https://schema.org/Article">
+          <a href="PBC-story.html" itemprop="url">
+            <img src="../images/PBC3.jpg" alt="Classic crosshatch peanut butter cookies with crisp fork marks" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="headline">Classic Crosshatch Peanut Butter Cookies</h3>
+            <p class="excerpt" itemprop="description">Peanut-forward cookies with crisp crosshatch ridges and soft centers.</p>
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Quick Breads & Loaves -->
+    <section class="recipe-group" data-group="loaves" aria-labelledby="group-loaves">
+      <h2 id="group-loaves" class="recipe-group-heading">Quick Breads &amp; Loaves</h2>
+      <div class="recipe-grid">
+
+        <article class="post-card" data-category="loaves" itemscope itemtype="https://schema.org/Article">
+          <a href="Rick-B-Bread.html" itemprop="url">
+            <img src="../images/Banana-Bread-Profile.jpg" alt="Banana bread loaf on a cutting board" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="headline">Rick’s &quot;No Nuts&quot; Banana Bread</h3>
+            <p class="excerpt" itemprop="description">A moist banana loaf made with four ripe bananas, two mashed and two whipped with sugar.</p>
+          </a>
+        </article>
+
+        <article class="post-card" data-category="loaves" itemscope itemtype="https://schema.org/Article">
+          <a href="Cornbread-story.html" itemprop="url">
+            <img src="../images/Cornbread2.jpg" alt="Golden gluten-free mini cornbread loaves cooling on a wire rack" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="headline">Semi-Homemade Mini Cornbread Loaves</h3>
+            <p class="excerpt" itemprop="description">Individual holiday loaves made with gluten-free cornbread mix, oat creamer, honey, butter and olive oil.</p>
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Cakes & Shortcakes -->
+    <section class="recipe-group" data-group="cakes" aria-labelledby="group-cakes">
+      <h2 id="group-cakes" class="recipe-group-heading">Cakes &amp; Shortcakes</h2>
+      <div class="recipe-grid">
+
+        <article class="post-card" data-category="cakes" itemscope itemtype="https://schema.org/Article">
+          <a href="sscake.html" itemprop="url">
+            <img src="../images/sscake.jpg" alt="Strawberry Shortcake - a perfect summer treat!" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="headline">Strawberry Shortcake</h3>
+            <p class="excerpt" itemprop="description">Rick’s birthday shortcake pairs buttermilk biscuits with macerated strawberries and whipped cream.</p>
+          </a>
+        </article>
+
+        <article class="post-card" data-category="cakes" itemscope itemtype="https://schema.org/Article">
+          <a href="bertha-story.html" itemprop="url">
+            <img src="../images/bertha5.jpg" alt="Crescent nut roll ready to slice" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="headline">Bertha's Coffee Cake: Our Evolution of a Slovak Nut Roll</h3>
+            <p class="excerpt" itemprop="description">The story behind Bertha’s Coffee Cake and our evolution of a Slovak nut roll.</p>
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+    <p id="baking-empty" class="recipe-empty">No baking stories match that search or filter.</p>
+
+    <nav class="post-next-steps screen-only" aria-label="Next steps">
+      <div class="post-back">
+        <a href="../essential-tools/index.html" class="post-forward">Explore the pans and pantry staples we use in our kitchen</a>
+        <a href="../index.html">Back to Kitchen</a>
+      </div>
+    </nav>
+
+  </main>
+
+  <!-- Footer Include -->
+  {% include footer.html %}
+
+  <script>
+    (function () {
+      const searchInput = document.getElementById('baking-search');
+      const filterButtons = Array.from(document.querySelectorAll('.filter-btn'));
+      const groups = Array.from(document.querySelectorAll('.recipe-group'));
+      const cards = Array.from(document.querySelectorAll('.post-card'));
+      const emptyMsg = document.getElementById('baking-empty');
+      let activeFilter = 'all';
+
+      function applyFilters() {
+        const term = (searchInput.value || '').trim().toLowerCase();
+        let visibleTotal = 0;
+
+        cards.forEach((card) => {
+          const matchesCategory = activeFilter === 'all' || card.dataset.category === activeFilter;
+          const matchesText = !term || card.textContent.toLowerCase().includes(term);
+          const show = matchesCategory && matchesText;
+          card.style.display = show ? '' : 'none';
+          if (show) visibleTotal += 1;
+        });
+
+        groups.forEach((group) => {
+          const hasVisible = Array.from(group.querySelectorAll('.post-card')).some(
+            (card) => card.style.display !== 'none'
+          );
+          group.style.display = hasVisible ? '' : 'none';
+        });
+
+        emptyMsg.style.display = visibleTotal === 0 ? 'block' : 'none';
+      }
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeFilter = btn.dataset.filter;
+          filterButtons.forEach((b) => b.classList.toggle('is-active', b === btn));
+          applyFilters();
+        });
+      });
+
+      searchInput.addEventListener('input', applyFilters);
+    })();
+  </script>
+
+</body>
+</html>
