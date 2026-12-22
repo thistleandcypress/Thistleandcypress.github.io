@@ -2,5 +2,5 @@ markdown: kramdown
 plugins:
   - jekyll-redirect-from
 title: Thistle & Cypress
-url: https://thistleandcypress.github.io
+url: https://thistleandcypress.com
 baseurl: ""
