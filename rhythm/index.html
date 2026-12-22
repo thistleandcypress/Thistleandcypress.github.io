@@ -86,6 +86,38 @@
     ]
   }
   </script>
+<style>
+/* Rhythm destinations */
+body.rhythm-page .rhythm-sections {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: var(--tc-world-section-gap) 0;
+}
+body.rhythm-page .rhythm-destination {
+  max-width: var(--tc-world-reading);
+  margin: 0 auto;
+  padding-bottom: clamp(1.5rem, 2.5vw, 2.25rem);
+}
+body.rhythm-page .rhythm-destination + .rhythm-destination {
+  padding-top: 0.5rem;
+}
+body.rhythm-page .rhythm-destination h2 {
+  font-size: 1.55rem;
+  line-height: 1.25;
+  text-align: center;
+}
+body.rhythm-page .rhythm-destination h2 a {
+  color: var(--tc-ink);
+  text-underline-offset: 0.22em;
+}
+body.rhythm-page .rhythm-destination h2 a:hover,
+body.rhythm-page .rhythm-destination h2 a:focus-visible {
+  color: var(--tc-green);
+}
+body.rhythm-page .rhythm-destination p {
+  text-align: left;
+}
+</style>
 </head>
 
 <body class="rhythm-page">
@@ -137,53 +169,28 @@
 
     </section>
 
-    <section class="rhythm-sections">
-
-      <div class="rhythm-destination">
-        <h2>Daily Rhythm</h2>
-        <ul class="pillar-list">
-          <li>
-            <a href="/rhythm/daily-rituals/"><strong>Daily Rituals</strong></a>
-            — repeatable habits, movement, and grounding practices that give ordinary days steady footing without feeling mechanical.
-          </li>
-          <li>
-            <a href="/rhythm/mindful-moments/"><strong>Mindful Moments</strong></a>
-            — deliberate pauses, quiet observations, and small resets that bring clarity and breath when the day pulls fast.
-          </li>
-        </ul>
-      </div>
-
-      <div class="rhythm-destination">
-        <h2>Living the Seasons</h2>
-        <ul class="pillar-list">
-          <li>
-            <a href="/rhythm/seasonal-living/"><strong>Seasonal Living</strong></a>
-            — adapting energy, routines, and life at home to shifts in daylight, weather, work, and the turning year.
-          </li>
-        </ul>
-      </div>
-
-      <div class="rhythm-destination">
-        <h2>Growth &amp; Learning</h2>
-        <ul class="pillar-list">
-          <li>
-            <a href="/rhythm/enrichment/"><strong>Enrichment</strong></a>
-            — books, patterns, ideas, and new pursuits that stretch curiosity and keep long-term growth alive.
-          </li>
-        </ul>
-      </div>
-
-      <div class="rhythm-destination">
-        <h2>Tools &amp; References</h2>
-        <ul class="pillar-list">
-          <li>
-            <a href="/rhythm/resources/"><strong>Resources</strong></a>
-            — research guides, contemplative reading, and curated links to practices, gear, and values-aligned brands that support daily rhythm.
-          </li>
-        </ul>
-      </div>
-
-    </section>
+    <section class="rhythm-sections" aria-label="Explore Rhythm">
+<article class="rhythm-destination">
+<h2><a href="/rhythm/daily-rituals/">Daily Rituals</a></h2>
+<p>The small practices that give a day its shape. Explore repeatable habits, movement, and grounding routines that help us begin, carry on, and return.</p>
+</article>
+<article class="rhythm-destination">
+<h2><a href="/rhythm/mindful-moments/">Mindful Moments</a></h2>
+<p>A little space for quiet observation. These pauses invite us to breathe, notice what is around us, and find our footing when the day gathers speed.</p>
+</article>
+<article class="rhythm-destination">
+<h2><a href="/rhythm/seasonal-living/">Seasonal Living</a></h2>
+<p>Follow the changing light, weather, and work of the year. Here we consider how routines and life at home shift with the seasons.</p>
+</article>
+<article class="rhythm-destination">
+<h2><a href="/rhythm/enrichment/">Enrichment</a></h2>
+<p>Books, patterns, ideas, and new pursuits keep curiosity alive. Explore the things we return to for learning and long-term growth.</p>
+</article>
+<article class="rhythm-destination">
+<h2><a href="/rhythm/resources/">Resources</a></h2>
+<p>A collection of research guides, contemplative reading, and practical references to support the rhythms we cultivate at home.</p>
+</article>
+</section>
 
     <section>
       <p class="back-link" style="margin-top: 2rem;">
