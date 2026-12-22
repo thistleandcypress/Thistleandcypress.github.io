@@ -892,19 +892,19 @@ body.home-page .hero {
 }
 
 body.kitchen-page .hero {
-  background-image: url("kitchen/images/Pillar Background Thistle and Cypress Cooking.PNG");
+  background-image: url("hero-images/New Kitchen Hero.jpeg");
 }
 
 body.garden-page .hero {
-  background-image: url("garden/images/garden-hero3.jpg");
+  background-image: url("hero-images/New Garden Hero.jpeg");
 }
 
 body.craft-page .hero {
-  background-image: url("craft/images/Pillar Background Thistle and Cypress Craft.PNG");
+  background-image: url("hero-images/New Craft Hero.jpeg");
 }
 
 body.rhythm-page .hero {
-  background-image: url("rhythm/images/Pillar Background Thistle and Cypress Rhythm.PNG");
+  background-image: url("hero-images/New Rhythm Hero.jpeg");
 }
 
 /* Kitchen sub-pillar hero backgrounds (specific overrides) */
