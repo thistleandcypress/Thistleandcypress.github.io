@@ -92,6 +92,38 @@
     ]
   }
   </script>
+<style>
+/* Wine and Travel destinations */
+body.wine-travel-page .wine-travel-sections {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: var(--tc-world-section-gap) 0;
+}
+body.wine-travel-page .wine-travel-destination {
+  max-width: var(--tc-world-reading);
+  margin: 0 auto;
+  padding-bottom: clamp(1.5rem, 2.5vw, 2.25rem);
+}
+body.wine-travel-page .wine-travel-destination + .wine-travel-destination {
+  padding-top: 0.5rem;
+}
+body.wine-travel-page .wine-travel-destination h2 {
+  font-size: 1.55rem;
+  line-height: 1.25;
+  text-align: center;
+}
+body.wine-travel-page .wine-travel-destination h2 a {
+  color: var(--tc-ink);
+  text-underline-offset: 0.22em;
+}
+body.wine-travel-page .wine-travel-destination h2 a:hover,
+body.wine-travel-page .wine-travel-destination h2 a:focus-visible {
+  color: var(--tc-green);
+}
+body.wine-travel-page .wine-travel-destination p {
+  text-align: left;
+}
+</style>
 </head>
 
 <body class="wine-travel-page">
@@ -149,54 +181,25 @@
 
     </section>
 
-    <!-- GROUPED SUB-PILLARS -->
-    <section class="wine-travel-sections">
-
-      <div class="wine-travel-destination">
-
-        <h2>The Terroir</h2>
-
-        <ul class="pillar-list">
-          <li>
-            <a href="/wine-travel/wine/"><strong>Wine &amp; Terroir</strong></a>
-            — exploring regional vineyards, local winemaking traditions, and the distinct sense of place, climate, and craft found in every bottle.
-          </li>
-        </ul>
-
-      </div>
-
-      <div class="wine-travel-destination">
-
-        <h2>Exploration &amp; Journeys</h2>
-
-        <ul class="pillar-list">
-          <li>
-            <a href="/wine-travel/america/"><strong>American Destinations</strong></a>
-            — journeys, city playbooks, and slow explorations across landscapes, routes, and regional stops closer to home.
-          </li>
-
-          <li>
-            <a href="/wine-travel/international/"><strong>World Journeys</strong></a>
-            — international itineraries, architectural transit guides, and memories from abroad—including our Mediterranean and eclipse travels, along with the pivots and lessons along the route.
-          </li>
-        </ul>
-
-      </div>
-
-      <div class="wine-travel-destination">
-
-        <h2>Resources</h2>
-
-        <ul class="pillar-list">
-          <li>
-            <a href="/wine-travel/resources/"><strong>Wine &amp; Travel Resources</strong></a>
-            — curated tasting and travel references, planning guides, and links to favorite bottles, producers, gear, and destinations.
-          </li>
-        </ul>
-
-      </div>
-
-    </section>
+    <!-- WINE AND TRAVEL DESTINATIONS -->
+    <section class="wine-travel-sections" aria-label="Explore Wine and Travel">
+<article class="wine-travel-destination">
+<h2><a href="/wine-travel/wine/">Wine &amp; Terroir</a></h2>
+<p>Explore the vineyards, traditions, and people behind regional wines, and the way soil and climate find their expression in the glass.</p>
+</article>
+<article class="wine-travel-destination">
+<h2><a href="/wine-travel/america/">American Destinations</a></h2>
+<p>Take the slower road through familiar cities and regional landscapes, with notes on places, routes, and the details worth noticing.</p>
+</article>
+<article class="wine-travel-destination">
+<h2><a href="/wine-travel/international/">World Journeys</a></h2>
+<p>Travel beyond home through itineraries, architecture, and memories gathered along the way, including our Mediterranean and eclipse travels.</p>
+</article>
+<article class="wine-travel-destination">
+<h2><a href="/wine-travel/resources/">Wine &amp; Travel Resources</a></h2>
+<p>Return to our tasting and travel references for planning guides and links to producers, bottles, gear, and destinations.</p>
+</article>
+</section>
 
     <!-- BACK TO MAIN -->
     <section>
