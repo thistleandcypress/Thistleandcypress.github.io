@@ -100,6 +100,23 @@
         grid-template-columns: 1fr;
       }
     }
+    .recipe-grid .post-card {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+    .recipe-grid .post-card a {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+    .recipe-grid .post-thumb {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      height: auto;
+      object-fit: cover;
+      border-radius: 8px;
+    }
     .recipe-empty {
       display: none;
       padding: 1.5rem;
@@ -120,7 +137,7 @@
     </div>
   </header>
 
-  <nav role="navigation" aria-label="Primary navigation">
+  <nav aria-label="Primary navigation">
     <a href="/">Home</a>
     <a href="/about.html">About</a>
     <a href="/kitchen/index.html" class="active" aria-current="page">Kitchen</a>
@@ -130,7 +147,7 @@
     <a href="/wine-travel/index.html">Wine &amp; Travel</a>
   </nav>
 
-  <nav class="subnav" role="navigation" aria-label="Kitchen sections">
+  <nav class="subnav" aria-label="Kitchen sections">
     <a href="../index.html">Kitchen</a>
     <a href="../baking/index.html">Baking</a>
     <a href="../cooking/index.html">Cooking</a>
@@ -140,7 +157,7 @@
     <a href="../new-finds/index.html">New Finds</a>
   </nav>
 
-  <main role="main">
+  <main>
 
     <section class="welcome-text">
       <p>
@@ -157,7 +174,7 @@
         aria-label="Search recipes"
       >
       <div class="recipe-filters" role="group" aria-label="Recipe categories">
-        <button type="button" class="filter-btn is-active" data-filter="all">All (24)</button>
+        <button type="button" class="filter-btn is-active" data-filter="all">All (27)</button>
         <button type="button" class="filter-btn" data-filter="sweet">Cookies &amp; Sweet Treats</button>
         <button type="button" class="filter-btn" data-filter="bread-pasta">Breads, Rolls &amp; Pasta</button>
         <button type="button" class="filter-btn" data-filter="savory">Soups, Mains &amp; Dressings</button>
@@ -301,7 +318,7 @@
           <a href="vinaigrette.html" itemprop="url">
             <img src="../images/vdress1.jpg" alt="Thistle &amp; Cypress House Vinaigrette" class="post-thumb" itemprop="image" loading="lazy">
             <h3 itemprop="name">House Vinaigrette</h3>
-            <p class="excerpt" itemprop="description">Our daily standard—an uncomplicated dressing that lets greens shine.</p>
+            <p class="excerpt" itemprop="description">Our everyday dressing pairs olive oil, apple cider vinegar and Dijon in a simple shaker method.</p>
           </a>
         </article>
 
@@ -377,6 +394,22 @@
           </a>
         </article>
 
+        <article class="post-card" data-category="savory" itemscope itemtype="https://schema.org/Recipe">
+          <a href="hamsalad-recipe.html" itemprop="url">
+            <img src="../images/hs1.jpg" alt="Savory Leftover Christmas Ham Salad served with a toasted biscuit and honey" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="name">Savory Leftover Christmas Ham Salad</h3>
+            <p class="excerpt" itemprop="description">No sweet relish, no sugar—ground ham, kosher dill pickles, celery, onion, Dijon mustard, and smoked paprika.</p>
+          </a>
+        </article>
+
+        <article class="post-card" data-category="savory" itemscope itemtype="https://schema.org/Recipe">
+          <a href="parmash-recipe.html" itemprop="url">
+            <img src="../images/par1.jpg" alt="Roasted Parsnip and Fennel Mash" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="name">Roasted Parsnip &amp; Fennel Mash</h3>
+            <p class="excerpt" itemprop="description">Roasted uncovered and steam-roasted under foil, finished with a garlic-thyme butter infusion, SOWN creamer, and Dijon.</p>
+          </a>
+        </article>
+
       </div>
     </section>
 
@@ -438,3 +471,4 @@
 
 </body>
 </html>
+```[cite: 1]
