@@ -101,7 +101,7 @@
     "@context": "https://schema.org",
     "@type": "ItemList",
     "@id": "https://thistleandcypress.com/kitchen/cooking/#cooking-articles",
-    "numberOfItems": 17,
+    "numberOfItems": 19,
     "itemListElement": [
       {
         "@type": "ListItem",
@@ -306,6 +306,30 @@
           "image": "https://thistleandcypress.com/kitchen/images/sr3.jpg",
           "author": { "@type": "Organization", "name": "Thistle & Cypress" }
         }
+      },
+      {
+        "@type": "ListItem",
+        "position": 18,
+        "item": {
+          "@type": "Article",
+          "headline": "Savory Leftover Christmas Ham Salad",
+          "description": "No sweet relish, no sugar—ground ham, kosher dill pickles, celery, onion, Dijon mustard, and smoked paprika served on a toasted biscuit with honey.",
+          "url": "https://thistleandcypress.com/kitchen/cooking/hamsalad-story.html",
+          "image": "https://thistleandcypress.com/kitchen/images/hs1.jpg",
+          "author": { "@type": "Organization", "name": "Thistle & Cypress" }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 19,
+        "item": {
+          "@type": "Article",
+          "headline": "Roasted Parsnip & Fennel Mash",
+          "description": "Skipping the boiling pot to keep flavor, fiber, and nutrients intact—our first batch of roasted mashed parsnips with leftover Christmas Eve fennel.",
+          "url": "https://thistleandcypress.com/kitchen/cooking/parmash-story.html",
+          "image": "https://thistleandcypress.com/kitchen/images/par1.jpg",
+          "author": { "@type": "Organization", "name": "Thistle & Cypress" }
+        }
       }
     ]
   }
@@ -448,7 +472,7 @@
         aria-label="Search cooking stories"
       >
       <div class="recipe-filters" role="group" aria-label="Cooking categories">
-        <button type="button" class="filter-btn is-active" data-filter="all">All (17)</button>
+        <button type="button" class="filter-btn is-active" data-filter="all">All (19)</button>
         <button type="button" class="filter-btn" data-filter="pasta">Pasta &amp; Dough</button>
         <button type="button" class="filter-btn" data-filter="soups">Soups &amp; Stews</button>
         <button type="button" class="filter-btn" data-filter="mains">Mains &amp; Braises</button>
@@ -621,6 +645,22 @@
           </a>
         </article>
 
+        <article class="post-card" data-category="sides-breakfast" itemscope itemtype="https://schema.org/Article">
+          <a href="hamsalad-story.html" itemprop="url">
+            <img src="../images/hs1.jpg" alt="Savory Leftover Christmas Ham Salad served with a toasted biscuit and honey" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="headline">Savory Leftover Christmas Ham Salad</h3>
+            <p class="excerpt" itemprop="description">No sweet relish, no sugar—ground ham, kosher dill pickles, celery, onion, Dijon mustard, and smoked paprika served on a toasted biscuit with honey.</p>
+          </a>
+        </article>
+
+        <article class="post-card" data-category="sides-breakfast" itemscope itemtype="https://schema.org/Article">
+          <a href="parmash-story.html" itemprop="url">
+            <img src="../images/par1.jpg" alt="Roasted Parsnip and Fennel Mash" class="post-thumb" itemprop="image" loading="lazy">
+            <h3 itemprop="headline">Roasted Parsnip &amp; Fennel Mash</h3>
+            <p class="excerpt" itemprop="description">Skipping the boiling pot to keep flavor, fiber, and nutrients intact—our first batch of roasted mashed parsnips with leftover Christmas Eve fennel.</p>
+          </a>
+        </article>
+
       </div>
     </section>
 
@@ -653,7 +693,7 @@
 
         cards.forEach((card) => {
           const matchesCategory = activeFilter === 'all' || card.dataset.category === activeFilter;
-          const matchesText = !term || card.textContent.toLowerCase().includes(query);
+          const matchesText = !term || card.textContent.toLowerCase().includes(term);
           const show = matchesCategory && matchesText;
           card.style.display = show ? '' : 'none';
           if (show) visibleTotal += 1;
